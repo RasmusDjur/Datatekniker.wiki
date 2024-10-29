@@ -81,6 +81,7 @@ Trin 6: Lav dit første commit (med en besked)
 
 # Hvad er en merge conflict? Hvordan løser man en merge conflict?
 En merge conflict opstår, når du forsøger at flette to grene, og begge grene har ændringer i de samme linjer i en fil. Git kan derfor ikke automatisk vælge, hvilken ændring der skal beholdes. 
+
 For at løse konflikten skal du åbne filen, vælge hvilken ændring du vil beholde (eller kombinere dem), gemme filen, tilføje den til staging med git add, og derefter lave et commit for at afslutte fletningen.
 
 # Ekstra
