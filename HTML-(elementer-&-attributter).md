@@ -79,9 +79,9 @@
 ## Interaktive Elementer (HTML5)
 - ```<details>``` og ```<summary>```: Skaber sammenklappelige sektioner.
 - ```<dialog>```: Bruges til modale dialogbokse.
-
-<br><br>
 ---
+<br><br>
+
 # ATTRIBUTTER
 
 ## Almindelige HTML-Attributter
