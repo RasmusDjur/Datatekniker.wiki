@@ -1,0 +1,4 @@
+- Projekt = Repository
+- Working directory = Mappelokation på computeren, hvor Repository ligger
+- Commit = Gem i git-databasen
+- Staging = Før vi laver commit, forbereder vi og vælger, hvilke filer vi vil commit
