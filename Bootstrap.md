@@ -5,8 +5,13 @@ Comes with a responsive, 12-column, CSS grid system for layouts.
 Easy to customize & also ensures browser compatibility (for supported browsers).
 
 ## Elements 
+- <h1> - <h6> Bootstrap 5 styles HTML headings with a bolder font-weight and a responsive font-size. (You can also use .h1 to .h6 classes on other elements to make them behave as headings if you want).
+- The <small> element (and .small class) is used to create smaller, secondary text in heading.
+- The <mark> element (and .mark class) will style the background color yellow and add some padding.
+- The <abbr> will style the element with a dotted border bottom and a cursor with a quistion mark on hover. 
 
 ## Classes
+- The class .display-1 to .display-6 are headings used to stand out more than normal headings (larger font-size and lighter font-weight)
 - The .container class provides a responsive Fixed width container.
 - The .container-fluid class provides a full width container, spanning the entire width of the viewport. 
 
@@ -37,5 +42,5 @@ The Bootstrap 5 grid system has six classes:
 
 .col alone lets columns auto-adjust to fit equally within the row & combining .col with specific sizes lets Bootstrap fill in the rest of the row equally.
 
-### Rem
+## Rem
 rem: Root-relative unit based on the <html> font size (1rem = root font size, typically 16px by default).
