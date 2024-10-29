@@ -15,7 +15,7 @@ Easy to customize & also ensures browser compatibility (for supported browsers).
 - The ```.container``` class provides a responsive Fixed width container.
 - The ```.container-fluid``` class provides a full width container, spanning the entire width of the viewport. 
 
-### Padding.
+## Padding.
 - The ```.p-3``` adds padding on all sides of the element.
 - The ```.pt-3``` adds padding to the top.
 - The ```.pb-3``` adds padding to the bottom.
@@ -25,7 +25,7 @@ Easy to customize & also ensures browser compatibility (for supported browsers).
 - The ```.px-3``` adds padding to the left and right. 
 - The ```{size}``` in these classes typically ranges from ```0``` to ```5```, with ```0``` representing no padding and ```5``` representing the largest padding value in bootstrap.   
 
-### Grid.
+## Grid.
 The Bootstrap grid provides a 12-column responsive structure, customizable at different screen sizes, letting you build layouts that adapt from desktops to mobile devices easily.
 
 ![2024_10_29_13_15_26_Bootstrap_5_Grid_Basic_og_3_flere_sider_Profil_1_Microsoft_Edge](https://github.com/user-attachments/assets/007d7d65-0fde-49ae-ac21-2d023c0ba72b)
