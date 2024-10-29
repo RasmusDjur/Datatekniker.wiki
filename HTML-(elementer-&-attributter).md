@@ -81,3 +81,11 @@
 - ```<dialog>```: Bruges til modale dialogbokse.
 
 # ATTRIBUTTER
+
+## Liste med Almindelige HTML-Attributter
+
+- **`id`**: Unikt id for et element, som bruges til CSS og JavaScript.
+- **`class`**: Definerer én eller flere klasser for et element, bruges til styling og scripting.
+- **`style`**: Inline CSS-styling for et element.
+- **`title`**: Viser en tooltiptekst, når man holder musen over elementet.
+- **`lang`**: Angiver sproget på elementets indhold, fx `lang="da"`.
