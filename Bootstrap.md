@@ -5,7 +5,7 @@ Comes with a responsive, 12-column, CSS grid system for layouts.
 Easy to customize & also ensures browser compatibility (for supported browsers).
 
 ## Elements 
-- <h1> - <h6> Bootstrap 5 styles HTML headings with a bolder font-weight and a responsive font-size. (You can also use .h1 to .h6 classes on other elements to make them behave as headings if you want).
+- ```<h1> - <h6>``` Bootstrap 5 styles HTML headings with a bolder font-weight and a responsive font-size. (You can also use .h1 to .h6 classes on other elements to make them behave as headings if you want).
 - The <small> element (and .small class) is used to create smaller, secondary text in heading.
 - The <mark> element (and .mark class) will style the background color yellow and add some padding.
 - The <abbr> will style the element with a dotted border bottom and a cursor with a quistion mark on hover. 
