@@ -1,3 +1,4 @@
+## Git
 # 1. Hvorfor findes Git?
 Git blev skabt for at løse problemer med versionskontrol i softwareudvikling. Før Git måtte udviklere ofte arbejde på projekter alene eller sende filer manuelt mellem hinanden, hvilket førte til konflikter og besvær med at holde styr på ændringer. Git gør det muligt at holde styr på ændringer i kodefiler over tid, arbejde kollaborativt og undgå fejl i kodebasen.
 
@@ -44,7 +45,7 @@ Forestil dig en linje, der repræsenterer Main eller Master, og på forskellige 
 
 ![2024_10_29_08_49_55_Unavngiven_præsentation_Google_Slides_Google_Chrome](https://github.com/user-attachments/assets/182fe2e1-3ad7-4194-bf7a-c339c8780027)
 
-# GitBash
+## GitBash
 Git Bash er et kommandolinjeværktøj, der giver en Unix-lignende kommandolinjeoplevelse på Windows. Det er primært designet til at give Windows-brugere adgang til Git-kommandolinjeværktøjer og -funktioner på samme måde som på Linux og macOS. Git Bash indeholder Bash-skal og et sæt af standard Unix-værktøjer, der giver en bekendt kommandolinjemiljø, som Git-brugere ofte arbejder med.
 
 Med Git Bash kan du:
@@ -77,6 +78,10 @@ Trin 5: Tilføj Readme.txt til staging-området
 
 Trin 6: Lav dit første commit (med en besked)
 - ' git commit -m "Tilføj Readme.txt fil til projektet" ' 
+
+Hvad er en merge conflict? Hvordan løser man en merge conflict?
+- En merge conflict opstår, når du forsøger at flette to grene, og begge grene har ændringer i de samme linjer i en fil. Git kan derfor ikke automatisk vælge, hvilken ændring der skal beholdes.
+- For at løse konflikten skal du åbne filen, vælge hvilken ændring du vil beholde (eller kombinere dem), gemme filen, tilføje den til staging med git add, og derefter lave et commit for at afslutte fletningen.
 
 # Ekstra
 - Projekt = Repository
