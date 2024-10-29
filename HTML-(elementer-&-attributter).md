@@ -80,7 +80,7 @@
 - ```<details>``` og ```<summary>```: Skaber sammenklappelige sektioner.
 - ```<dialog>```: Bruges til modale dialogbokse.
 
-
+<br><br>
 
 # ATTRIBUTTER
 
