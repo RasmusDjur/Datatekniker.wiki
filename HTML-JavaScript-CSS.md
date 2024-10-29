@@ -15,3 +15,15 @@
 - ```<hr>```: Skaber en horisontal linje til at adskille indhold.
 - ```<pre>```: Bevarer mellemrum og linjeskift for præformateret tekst.
 - ```<figure>``` og ```<figcaption>```: Bruges til billeder eller diagrammer med billedtekst.
+
+## Inline Tekstelementer
+- ```<b>```: Gør tekst fed, typisk uden semantisk betydning.
+- ```<strong>```: Fremhæver tekst med fed skrift og semantisk betydning.
+- ```<i>```: Skriver tekst i kursiv, typisk uden semantisk betydning.
+- ```<em>```: Fremhæver tekst med kursiv og semantisk betydning.
+- ```<small>```: Viser tekst i en mindre skriftstørrelse.
+- ```<sup>``` og ```<sub>```: Bruges til hævet og sænket skrift, fx i fodnoter. (sup hæver & sub sænker).
+- ```<mark>```: Fremhæver tekst som markering.
+- ```<abbr>```: Angiver en forkortelse. (Attributter: title giver en fuld version af forkortelsen, der vises som tooltip).
+- ```<code>```: Bruges til inline kode.
+- ```<kbd>```: Angiver tastaturinput.
