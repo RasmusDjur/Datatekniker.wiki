@@ -1,3 +1,5 @@
+# ELEMENTER
+
 ## Grundlæggende Struktur-Elementer
 - ```<!DOCTYPE html>```: Deklarerer dokumenttypen.
 - ```<html>```: Root elementet i et HTML-dokument. (Attributter: ```lang``` angiver sproget, fx ```lang="da"``` for dansk).
@@ -77,3 +79,5 @@
 ## Interaktive Elementer (HTML5)
 - ```<details>``` og ```<summary>```: Skaber sammenklappelige sektioner.
 - ```<dialog>```: Bruges til modale dialogbokse.
+
+# ATTRIBUTTER
