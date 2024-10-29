@@ -44,6 +44,9 @@ Forestil dig en linje, der repræsenterer Main eller Master, og på forskellige 
 
 ![2024_10_29_08_49_55_Unavngiven_præsentation_Google_Slides_Google_Chrome](https://github.com/user-attachments/assets/182fe2e1-3ad7-4194-bf7a-c339c8780027)
 
+# GitBash
+Git Bash er et kommandolinjeværktøj, der giver en Unix-lignende kommandolinjeoplevelse på Windows. Det er primært designet til at give Windows-brugere adgang til Git-kommandolinjeværktøjer og -funktioner på samme måde som på Linux og macOS. Git Bash indeholder Bash-skal og et sæt af standard Unix-værktøjer, der giver en bekendt kommandolinjemiljø, som Git-brugere ofte arbejder med.
+
 # Ekstra
 - Projekt = Repository
 - Working directory = Mappelokation på computeren, hvor Repository ligger
