@@ -56,27 +56,27 @@ Med Git Bash kan du:
 # Opret projekt med Git Bash
 Trin 1: Initialiser et nyt Git-projekt 
 - Åbn Git Bash og naviger til den ønskede placering, hvor du vil oprette projektet. 
-- I mit tilfælde: cd /c/Users/Rad/Desktop 
-- Bekræft din placering: skriv pwd. stien skulle i mit tilfælde vise /c/Users/Rad/Desktop
+- I mit tilfælde: ' cd /c/Users/Rad/Desktop '
+- Bekræft din placering: skriv ' pwd '. stien skulle i mit tilfælde vise /c/Users/Rad/Desktop
 
 Trin 2: Opret en ny projektmappe 
-- Opretter en ny mappe: mkdir mit-projekt
-- navigere ind i projektmappen: cd mit-projekt
+- Opretter en ny mappe: ' mkdir mit-projekt '
+- navigere ind i projektmappen: ' cd mit-projekt '
 
 Trin 3: Initialiser et Git-repository
-- Initialiser Git i mappen ved at skrive: git init
+- Initialiser Git i mappen ved at skrive: ' git init '
 
 Trin 4: Opret en Readme.txt fil 
-- echo "Dette er mit test projekt" > Readme.txt 
-- Bekræft at filen blev oprettet ved at liste filerne: ls 
+- ' echo "Dette er mit test projekt" > Readme.txt ' 
+- Bekræft at filen blev oprettet ved at liste filerne: ' ls ' 
 
 Trin 5: Tilføj Readme.txt til staging-området 
-- Git add Readme.txt
-- Tjek status for at sikre at Readme.txt er i staging området: git status
-- Git kan muligvis advare dig om linjeterminering med en besked som LF will be replaced by CRLF. Dette er normalt, især på Windows, og kan ignoreres. Hvis du vil fjerne denne advarsel fremover, kan du bruge følgende kommando: git config --global core.autocrlf true
+- ' git add Readme.txt '
+- Tjek status for at sikre at Readme.txt er i staging området: ' git status '
+- Git kan muligvis advare dig om linjeterminering med en besked som LF will be replaced by CRLF. Dette er normalt, især på Windows, og kan ignoreres. Hvis du vil fjerne denne advarsel fremover, kan du bruge følgende kommando: ' git config --global core.autocrlf true '
 
 Trin 6: Lav dit første commit (med en besked)
-- git commit -m "Tilføj Readme.txt fil til projektet" 
+- ' git commit -m "Tilføj Readme.txt fil til projektet" ' 
 
 # Ekstra
 - Projekt = Repository
