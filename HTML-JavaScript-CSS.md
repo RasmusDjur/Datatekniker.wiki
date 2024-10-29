@@ -66,7 +66,7 @@
 
 ## Metadata-Elementer
 - ```<meta>```: Definerer metadata som tegnsæt, viewport og forfatter.
-- Attributter for ```<meta>-elementet```:
+-- Attributter for ```<meta>-elementet```:
 - ```charset```: Angiver tegnsættet for dokumentet, typisk UTF-8 (fx ```<meta charset="UTF-8">```), hvilket sikrer korrekt visning af forskellige sprogtegn.
 - ```name``` og ```content```: Bruges til at definere tilpassede metadata. Eksempel: ```<meta name="description" content="En kort beskrivelse af siden">``` (giver søgemaskiner information om sidens indhold).
 - ```viewport```: Styrer, hvordan siden skal vises på mobile enheder. Eksempel: ```<meta name="viewport" content="width=device-width, initial-scale=1.0">``` gør, at siden skaleres til enhedens bredde og initialt vises med 100% zoom.
