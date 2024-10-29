@@ -45,8 +45,8 @@ Forestil dig en linje, der repræsenterer Main eller Master, og på forskellige 
 ![2024_10_29_08_49_55_Unavngiven_præsentation_Google_Slides_Google_Chrome](https://github.com/user-attachments/assets/182fe2e1-3ad7-4194-bf7a-c339c8780027)
 
 # Ekstra
-Projekt = Repository
-Working directory = Mappelokation på computeren, hvor Repository ligger
-Commit = Gem i git-databasen
-Staging = Før vi laver commit, forbereder vi og vælger, hvilke filer vi vil commit
+- Projekt = Repository
+- Working directory = Mappelokation på computeren, hvor Repository ligger
+- Commit = Gem i git-databasen
+- Staging = Før vi laver commit, forbereder vi og vælger, hvilke filer vi vil commit
 
