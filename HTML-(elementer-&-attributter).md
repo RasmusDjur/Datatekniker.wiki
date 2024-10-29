@@ -80,6 +80,8 @@
 - ```<details>``` og ```<summary>```: Skaber sammenklappelige sektioner.
 - ```<dialog>```: Bruges til modale dialogbokse.
 
+
+
 # ATTRIBUTTER
 
 ## Almindelige HTML-Attributter
