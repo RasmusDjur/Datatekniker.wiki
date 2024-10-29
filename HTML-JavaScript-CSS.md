@@ -1,2 +1,2 @@
 ## Grundlæggende Struktur-Elementer
-- **<!DOCTYPE html>** : Deklarerer dokumenttypen.
+- ```<!DOCTYPE html>``` : Deklarerer dokumenttypen.
