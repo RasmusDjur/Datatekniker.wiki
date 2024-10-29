@@ -22,6 +22,7 @@ Easy to customize & also ensures browser compatibility (for supported browsers).
 
 ### Grid.
 The Bootstrap grid provides a 12-column responsive structure, customizable at different screen sizes, letting you build layouts that adapt from desktops to mobile devices easily.
+
 ![2024_10_29_13_15_26_Bootstrap_5_Grid_Basic_og_3_flere_sider_Profil_1_Microsoft_Edge](https://github.com/user-attachments/assets/007d7d65-0fde-49ae-ac21-2d023c0ba72b)
 By assigning column classes, you control how much space each column takes within a row.
 For instance, .col-6 would occupy half the row width (6 out of 12 columns), while .col-4 would occupy one-third (4 out of 12).
