@@ -84,8 +84,33 @@
 
 ## Liste med Almindelige HTML-Attributter
 
-- **`id`**: Unikt id for et element, som bruges til CSS og JavaScript.
-- **`class`**: Definerer én eller flere klasser for et element, bruges til styling og scripting.
-- **`style`**: Inline CSS-styling for et element.
-- **`title`**: Viser en tooltiptekst, når man holder musen over elementet.
-- **`lang`**: Angiver sproget på elementets indhold, fx `lang="da"`.
+- ```id```: Unikt id for et element, som bruges til CSS og JavaScript.
+- ```class```: Definerer én eller flere klasser for et element, bruges til styling og scripting.
+- ```style```: Inline CSS-styling for et element.
+- ```title```: Viser en tooltiptekst, når man holder musen over elementet.
+- ```lang```: Angiver sproget på elementets indhold, fx ```lang="da"```.
+
+### Specifikke Attributter til Links og Billeder
+- ```href```: Angiver URL’en for et link (bruges i ```<a>```).
+- ```src```: Angiver kilden for et billede eller medie (bruges i ```<img>```, ```<video>```, ```<audio>```, ```<source>```).
+- ```alt```: Alternativ tekst for billeder, bruges til tilgængelighed (bruges i ```<img>```).
+- ```target```: Bestemmer, hvor linket åbnes, fx ```_blank``` for en ny fane (bruges i ```<a>```).
+
+### Formular- og Inputattributter
+- ```type```: Angiver typen af input, fx ```text```, ```password```, ```email``` (bruges i ```<input>```).
+- ```placeholder```: Vist tekst i et inputfelt, før brugeren skriver (bruges i ```<input>```).
+- ```value```: Standardværdi for en formular-kontrol (bruges i ```<input>```, ```<textarea>```, ```<option>```).
+- ```name```: Navngiver et formularfelt, bruges til at identificere data ved indsendelse.
+- ```required```: Gør et inputfelt obligatorisk.
+- ```maxlength```: Angiver det maksimale antal tegn for et inputfelt.
+
+### Medie- og Embedding-attributter
+- ```width``` og ```height```: Angiver bredden og højden af et element, ofte billeder og videoer.
+- ```controls```: Viser afspilningskontroller (bruges i ```<audio>``` og ```<video>```).
+- ```autoplay```: Starter automatisk afspilning af lyd eller video (bruges i ```<audio>``` og ```<video>```).
+
+### Metadata-attributter
+- ```charset```: Angiver tegnsættet, fx ```UTF-8``` (bruges i ```<meta>```).
+- ```name``` og ```content```: Bruges i ```<meta>``` til at definere metadata, fx beskrivelse af siden.
+- ```viewport```: Styrer, hvordan siden vises på mobile enheder (bruges i ```<meta>```).
+
