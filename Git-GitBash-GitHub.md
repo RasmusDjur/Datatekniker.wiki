@@ -84,7 +84,7 @@ En merge conflict opstår, når du forsøger at flette to grene, og begge grene 
 
 For at løse konflikten skal du åbne filen, vælge hvilken ændring du vil beholde (eller kombinere dem), gemme filen, tilføje den til staging med git add, og derefter lave et commit for at afslutte fletningen.
 
-## Ekstra
+# Ekstra
 - Projekt = Repository
 - Working directory = Mappelokation på computeren, hvor Repository ligger
 - Commit = Gem i git-databasen
