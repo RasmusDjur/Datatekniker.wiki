@@ -47,6 +47,12 @@ Forestil dig en linje, der repræsenterer Main eller Master, og på forskellige 
 # GitBash
 Git Bash er et kommandolinjeværktøj, der giver en Unix-lignende kommandolinjeoplevelse på Windows. Det er primært designet til at give Windows-brugere adgang til Git-kommandolinjeværktøjer og -funktioner på samme måde som på Linux og macOS. Git Bash indeholder Bash-skal og et sæt af standard Unix-værktøjer, der giver en bekendt kommandolinjemiljø, som Git-brugere ofte arbejder med.
 
+Med Git Bash kan du:
+- Initialisere nye Git-repositories (git init).
+- Staging, commit og push af ændringer (git add, git commit, git push).
+- Navigere rundt i filstrukturen med kommandoer som cd, ls, pwd.
+- Skrive og køre Bash-scripts, der kan automatisere opgaver.
+
 # Ekstra
 - Projekt = Repository
 - Working directory = Mappelokation på computeren, hvor Repository ligger
