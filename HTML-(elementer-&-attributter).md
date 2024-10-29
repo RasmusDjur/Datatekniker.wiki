@@ -81,7 +81,7 @@
 - ```<dialog>```: Bruges til modale dialogbokse.
 
 <br><br>
-
+---
 # ATTRIBUTTER
 
 ## Almindelige HTML-Attributter
