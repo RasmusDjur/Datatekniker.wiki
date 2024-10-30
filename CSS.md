@@ -193,9 +193,9 @@ En **value** (værdi) er den specifikke indstilling, som du anvender på en prop
 **Kant og Ramme (Border)**
 - ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
 - ```border-width```: Sætter bredden af kanten (f.eks. ```1px, 2px, 5px```).
-- ```border-style```: Definerer kantens stil (f.eks. solid, dashed, dotted).
+- ```border-style```: Definerer kantens stil (f.eks. ```solid, dashed, dotted```).
 - ```border-color```: Angiver kantens farve (f.eks. ```black, #cccccc, rgb(200, 100, 50)```).
-- ```border-radius```: Skaber afrundede hjørner (f.eks. 5px, 50% for cirkelform).
+- ```border-radius```: Skaber afrundede hjørner (f.eks. ```5px, 50%``` for cirkelform).
 
 **Layout og Boksmodel**
 - ```margin```: Tilføjer afstand uden for elementet. Kan specificeres individuelt som ```margin-top```, ```margin-right```, ```margin-bottom```, ```margin-left```.
