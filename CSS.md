@@ -1,4 +1,4 @@
-## Grundlæggende CSS-syntaks
+# Grundlæggende CSS-syntaks
 CSS bruges til at style HTML-elementer og består typisk af en selector, en property, og en value. 
 Syntaksen ser således ud: 
 ```css
@@ -16,7 +16,7 @@ p {
 
 Her bliver alle ```<p>```-elementer farvet blå.
 
-## Selector
+# Selector
 **Element**: Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 ```css
 h1 {
@@ -163,7 +163,7 @@ a[href*="example"] {
 ```
 Her bliver alle links, der inholder ```example``` i deres URL, lilla.
 
-## Property
+# Property
 En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
 
 **Tekst og Skrifttype**
@@ -185,3 +185,20 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 - ```background-size```: Definerer størrelsen på baggrundsbilledet (cover, contain, specifikke værdier som 100px).
 - ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. center, top left).
 - ```opacity```: Indstiller gennemsigtigheden af elementet (0 for helt gennemsigtig, 1 for helt uigennemsigtig).
+
+**Kant og Ramme (Border)**
+- ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
+- ```border-width```: Sætter bredden af kanten.
+- ```border-style```: Definerer kantens stil (f.eks. solid, dashed, dotted).
+- ```border-color```: Angiver kantens farve.
+- ```border-radius```: Skaber afrundede hjørner (f.eks. 5px, 50% for cirkelform).
+
+**Layout og Boksmodel**
+- ```margin```: Tilføjer afstand uden for elementet. Kan specificeres individuelt som ```margin-top```, ```margin-right```, ```margin-bottom```, ```margin-left```.
+- ```padding```: Tilføjer afstand inde i elementet. Kan også specificeres som ```padding-top```, ```padding-right```, osv.
+- ```width```: Definerer bredden på et element.
+- ```height```: Definerer højden på et element.
+- ```max-width og max-height```: Sætter maksimal bredde og højde på et element.
+- ```min-width og min-height```: Sætter minimal bredde og højde på et element.
+- ```box-sizing```: Bestemmer, hvordan bredde og højde beregnes (f.eks. ```content-box``` eller ```border-box```).
+
