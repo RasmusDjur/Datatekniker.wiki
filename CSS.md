@@ -122,7 +122,7 @@ h2::before {
 ```
 Her tilføjes en stjerne-emoji før hvert ```<h2>```-element.
 
-**```::first-line``` & ```::first-letter```: Formaterer første linje eller første bogstav af et element.
+**```::first-line``` & ```::first-letter```**: Formaterer første linje eller første bogstav af et element.
 ```css
 p::first-line {
   font-style: italic;
@@ -131,7 +131,7 @@ p::first-line {
 Her bliver den første linje i et ```<p>```-element kursiv.
 
 ## Attributvælgere
-**[attribut]**: Vælger elementer, der har en bestemt attribut.
+**```[attribut]```**: Vælger elementer, der har en bestemt attribut.
 ```css
 input[type="text"] {
   background-color: red;
@@ -139,7 +139,7 @@ input[type="text"] {
 ```
 Her får alle ```<input>```-felter med ```type="text"``` en rød baggrund.
 
-**[attribut^="værdi"]**: Vælger elementer, hvis attributværdi starter med en bestemt streng.
+**```[attribut^="værdi"]```**: Vælger elementer, hvis attributværdi starter med en bestemt streng.
 ```css
 a[href^="https"] {
   color: green;
@@ -147,7 +147,7 @@ a[href^="https"] {
 ```
 Her bliver alle link, der starter med ```https```, grønne.
 
-**[attribut$="værdi"]**: Vælger elementer, hvis attributværdi slutter med en bestemt string.
+**```[attribut$="værdi"]```**: Vælger elementer, hvis attributværdi slutter med en bestemt string.
 ```css
 img[scr$=".jpg"] {
   border: 2 px solid black;
@@ -155,7 +155,7 @@ img[scr$=".jpg"] {
 ```
 Her får alle billeder med ```.jpeg``` i deres ```src``` en sort kant.
 
-**[attribut*="værdi"]**: Vælger elementer, hvis attributværdi indholder en bestemt string.
+**```[attribut*="værdi"]```**: Vælger elementer, hvis attributværdi indholder en bestemt string.
 ```css
 a[href*="example"] {
   color: purple;
