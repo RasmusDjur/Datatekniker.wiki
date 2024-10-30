@@ -155,7 +155,7 @@ img[scr$=".jpg"] {
 ```
 Her får alle billeder med ```.jpeg``` i deres ```src``` en sort kant.
 
-**[attribut*="værdi"]**: Vælger elementer, hvis attributværdi indholder en bestemt string.
+[attribut*="værdi"]: Vælger elementer, hvis attributværdi indholder en bestemt string.
 ```css
 a[href*="example"] {
   color: purple;
