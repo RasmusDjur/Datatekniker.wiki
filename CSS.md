@@ -65,10 +65,11 @@ div p {
 }
 ```
 Her vil alle ```<p>```-elementer inde i et ````div```-element blive blå.
-
+---
 **Nabo**(```element1 + element2```): Vælger et element, der kommer direkte efter et bestemt element.
 ```css
 h1 + p {
   color: green;
 }
 ``` 
+---
