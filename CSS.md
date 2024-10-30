@@ -163,11 +163,15 @@ a[href*="example"] {
 ```
 Her bliver alle links, der inholder ```example``` i deres URL, lilla.
 
-# Property
-En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
+# Properties & Values
+**Hvad er en Property?**
+En **property** (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
+
+**Hvad er en Value?**
+En value (værdi) er den specifikke indstilling, som du anvender på en property. Den fortæller browseren præcis, hvordan property'en skal anvendes. Values kan være farver, tal, længder, procentdele eller andre specifikke værdier, afhængigt af hvilken property de er knyttet til.
 
 **Tekst og Skrifttype**
-- ```color```: Sætter farven på teksten.
+- ```color```: Sætter farven på teksten (f.eks. ```green, #ffffff, rgb(255,250,0).```
 - ```font-size```: Definerer størrelsen på skrifttypen (f.eks. ```16px, 1em```).
 - ```font-family```: Vælger skrifttypen (f.eks. ```Arial, sans-serif```).
 - ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. ```bold, normal, lighter```, eller tal som ```400, 700```).
@@ -175,11 +179,11 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 - ```text-align```: Justerer teksten inden for et element (f.eks. ```left, center, right```).
 - ```text-decoration```: Tilføjer linjer som understregning (```underline```), overstregning (```line-through```), eller fjernet linje (```none```).
 - ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
-- ```letter-spacing```: Bestemmer afstanden mellem bogstaver.
-- ```word-spacing```: Bestemmer afstanden mellem ord.
+- ```letter-spacing```: Bestemmer afstanden mellem bogstaver (f.eks. ```1px, 0.05em```).
+- ```word-spacing```: Bestemmer afstanden mellem ord (f.eks. ```2px, 0.2em```).
 
 **Farve og Baggrund**
-- ```background-color```: Indstiller baggrundsfarven på et element.
+- ```background-color```: Indstiller baggrundsfarven på et element (f.eks. ```lightblue, #f0f0f0, rgba(255,255,255,0.8)```).
 - ```background-image```: Tilføjer et baggrundsbillede (f.eks. ```url('billede.jpg')```).
 - ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (```repeat, no-repeat```).
 - ```background-size```: Definerer størrelsen på baggrundsbilledet (```cover, contain```, specifikke værdier som ```100px```).
@@ -188,18 +192,18 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 
 **Kant og Ramme (Border)**
 - ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
-- ```border-width```: Sætter bredden af kanten.
+- ```border-width```: Sætter bredden af kanten (f.eks. ```1px, 2px, 5px```).
 - ```border-style```: Definerer kantens stil (f.eks. solid, dashed, dotted).
-- ```border-color```: Angiver kantens farve.
+- ```border-color```: Angiver kantens farve (f.eks. ```black, #cccccc, rgb(200, 100, 50)```).
 - ```border-radius```: Skaber afrundede hjørner (f.eks. 5px, 50% for cirkelform).
 
 **Layout og Boksmodel**
 - ```margin```: Tilføjer afstand uden for elementet. Kan specificeres individuelt som ```margin-top```, ```margin-right```, ```margin-bottom```, ```margin-left```.
 - ```padding```: Tilføjer afstand inde i elementet. Kan også specificeres som ```padding-top```, ```padding-right```, osv.
-- ```width```: Definerer bredden på et element.
-- ```height```: Definerer højden på et element.
-- ```max-width og max-height```: Sætter maksimal bredde og højde på et element.
-- ```min-width og min-height```: Sætter minimal bredde og højde på et element.
+- ```width```: Definerer bredden på et element (f.eks. ```100px, 50%, auto```).
+- ```height```: Definerer højden på et element (f.eks. ```200px, 75%, auto```).
+- ```max-width og max-height```: Sætter maksimal bredde og højde på et element (f.eks. ```500px, 100vh```).
+- ```min-width og min-height```: Sætter minimal bredde og højde på et element (f.eks. ```150px, 30vh```).
 - ```box-sizing```: Bestemmer, hvordan bredde og højde beregnes (f.eks. ```content-box``` eller ```border-box```).
 
 **Positionering og Justering**
