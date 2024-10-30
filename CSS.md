@@ -4,7 +4,7 @@ Syntaksen ser således ud:
 selector {
   property: value;
 } 
-
+```
 
 Eksempel:
 ```css
