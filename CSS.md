@@ -72,3 +72,14 @@ h1 + p {
   color: green;
 }
 ``` 
+Her vil kun ```<p>```-elementet, som følger efter et ```<h1>```, blive grøn.
+
+**Generel** (```element1 ~ element2```): Vælger alle elementer, der er søskende til et andet element, men ikke nødvendigvis direkte efter.
+```css
+h1 ~ p {
+  color: purple;
+}
+```
+Her vil alle ```<p>```-elementer, som er søskende til et ```<h1>```, blive lilla.
+
+**```:hover```**
