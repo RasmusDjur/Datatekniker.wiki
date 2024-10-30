@@ -202,3 +202,10 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 - ```min-width og min-height```: Sætter minimal bredde og højde på et element.
 - ```box-sizing```: Bestemmer, hvordan bredde og højde beregnes (f.eks. ```content-box``` eller ```border-box```).
 
+**Positionering og Justering**
+- ```position```: Bestemmer positionstypen (```static, relative, absolute, fixed, sticky```).
+- ```top, right, bottom, left```: Bruges sammen med position til at placere elementet i forhold til forælder eller viewport.
+- ```display```: Bestemmer, hvordan elementet skal vises (block, inline, flex, grid, none).
+- ```float```: Bruges til at flyde et element til venstre eller højre (left, right).
+- ```clear```: Bestemmer, hvilke floats et element ikke må placeres ved siden af (left, right, both).
+- ```z-index```: Styrer lagrækkefølgen for overlappende elementer (højere værdi vises øverst).
