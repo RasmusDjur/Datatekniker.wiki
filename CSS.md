@@ -19,3 +19,13 @@ Her bliver alle ```<p>```-elementer farvet blå.
 ## CSS-Selectors
 **Elementvælger**: Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 
+**Classvælger**: Markeres med et punktum ```.``` og bruges til at style elementer med en bestemt klasse.
+```css
+.minKlasse {
+  font-size: 20px;
+}
+```
+```html
+<p class="minKlasse"></p>
+```   
+
