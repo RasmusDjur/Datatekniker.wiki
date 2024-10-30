@@ -56,5 +56,5 @@ h1, h2, h3 {
   color: navy;
 }
 ```
-Her får alle ```<h1>````,```<h2>```og```<h3>```-elementer farven navy.
+Her får alle ```<h1>```,```<h2>```og```<h3>```-elementer farven navy.
 
