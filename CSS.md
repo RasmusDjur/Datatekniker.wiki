@@ -17,8 +17,7 @@ p {
 Her bliver alle ```<p>```-elementer farvet blå.
 
 ## CSS-Selectors
-### **Elementvælger**: 
-Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
+### **Elementvælger**### : Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 ```css
 h1 {
   color: red;
