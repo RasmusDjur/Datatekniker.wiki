@@ -2,4 +2,4 @@ CSS bruges til at style HTML-elementer og består typisk af en selector, en prop
 Syntaksen ser således ud: 
 ``` selector {
   property: value;
-} ```
+} 
