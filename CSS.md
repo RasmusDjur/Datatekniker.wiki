@@ -81,7 +81,7 @@ h1 ~ p {
 }
 ```
 Her vil alle ```<p>```-elementer, som er søskende til et ```<h1>```, blive lilla.
-
+## Pseudo-klasser
 **```:hover```**: Anvendes, når en bruger holder musen over et element.
 ```css
 a:hover {
@@ -112,3 +112,21 @@ li:nth-child(2) {
 }
 ```
 Her bliver det andet ```<li>```-element orange.
+
+## Pseudo-elementer
+**```::before``` & ```::after```**: Anvendes til at tilføje indhold før eller efter et element.
+```css
+h2::before {
+  content: "🌟";
+}  
+```
+Her tilføjes en stjerne-emoji før hvert ```<h2>```-element.
+
+**```::first-line``` & ```::first-letter```: Formaterer første linje eller første bogstav af et element.
+```css
+p::first-line {
+  font-style: italic;
+}
+```
+Her bliver den første linje i et ```<p>```-element kursiv.
+
