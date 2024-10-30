@@ -88,7 +88,7 @@ a:hover {
   color: red;
 }
 ```
-Her vil links (````<a>```) blive røde, når man holder musen over dem.
+Her vil links (```<a>```) blive røde, når man holder musen over dem.
 
 **```:not(selector)```**: Vælger alle elementer, der ikke matcher en bestemt selector.
 ```css
@@ -96,3 +96,19 @@ div:not(.undtagelse) {
   background-color: yellow;
 }
 ```
+
+**```:first-child``` & ```:last-child```**: Vælger det første og sidste barn af et element.
+```css
+p:first-child {
+  font-weight: bold;
+}
+```
+Her bliver det første ```<p>```-element inde i dets forælder markeret med fed skrift.
+
+**```:nth-child(n)```**: Vælger elementer baseret på deres position blandt søskende.
+```css
+li:nth-child(2) {
+  color: orange;
+}
+```
+Her bliver det andet ```<li>```-element orange.
