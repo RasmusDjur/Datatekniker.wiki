@@ -58,3 +58,15 @@ h1, h2, h3 {
 ```
 Her får alle ```<h1>```,```<h2>```og```<h3>```-elementer farven navy.
 
+**Afkom**(```element element```: Vælger elementer, der er afkom af et andet element.
+```css
+div p {
+  color: blue;
+}
+Her vil alle ´´´´<p>´´´-elementer inde i et ´´´div´´´-element blive blå.
+**Nabo**(```element1 + element2```): Vælger et element, der kommer direkte efter et bestemt element.
+```css
+h1 + p {
+  color: green;
+}
+``` 
