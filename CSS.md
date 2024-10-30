@@ -169,11 +169,11 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 **Tekst og Skrifttype**
 - ```color```: Sætter farven på teksten.
 - ```font-size```: Definerer størrelsen på skrifttypen (f.eks. 16px, 1em).
--```font-family```: Vælger skrifttypen (f.eks. Arial, sans-serif).
--```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. bold, normal, lighter, eller tal som 400, 700).
--```font-style```: Angiver skrå tekst (f.eks. italic, normal).
--```text-align```: Justerer teksten inden for et element (f.eks. left, center, right).
--```text-decoration```: Tilføjer linjer som understregning (underline), overstregning (line-through), eller fjernet linje (none).
--```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
--```letter-spacing```: Bestemmer afstanden mellem bogstaver.
--```word-spacing```: Bestemmer afstanden mellem ord.
+- ```font-family```: Vælger skrifttypen (f.eks. Arial, sans-serif).
+- ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. bold, normal, lighter, eller tal som 400, 700).
+- ```font-style```: Angiver skrå tekst (f.eks. italic, normal).
+- ```text-align```: Justerer teksten inden for et element (f.eks. left, center, right).
+- ```text-decoration```: Tilføjer linjer som understregning (underline), overstregning (line-through), eller fjernet linje (none).
+- ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
+- ```letter-spacing```: Bestemmer afstanden mellem bogstaver.
+- ```word-spacing```: Bestemmer afstanden mellem ord.
