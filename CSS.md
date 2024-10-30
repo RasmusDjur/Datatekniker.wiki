@@ -101,6 +101,7 @@ En **value** (værdi) er den specifikke indstilling, som du anvender på en prop
 # Selector
 **Hvad er en Selector?**
 En **selector** er den del af CSS-koden, der bruges til at vælge (eller "pege på") specifikke HTML-elementer, som du ønsker at style. Selectors er afgørende i CSS, fordi de definerer, hvilke elementer en bestemt stylingregel skal anvendes på. De kan være meget præcise og målrette enkeltelementer, grupper af elementer, eller elementer med bestemte attributter, klasser, eller positioner.
+
 **Element**: Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 ```css
 h1 {
