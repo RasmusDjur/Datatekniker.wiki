@@ -168,23 +168,23 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 
 **Tekst og Skrifttype**
 - ```color```: Sætter farven på teksten.
-- ```font-size```: Definerer størrelsen på skrifttypen (f.eks. 16px, 1em).
-- ```font-family```: Vælger skrifttypen (f.eks. Arial, sans-serif).
-- ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. bold, normal, lighter, eller tal som 400, 700).
-- ```font-style```: Angiver skrå tekst (f.eks. italic, normal).
-- ```text-align```: Justerer teksten inden for et element (f.eks. left, center, right).
-- ```text-decoration```: Tilføjer linjer som understregning (underline), overstregning (line-through), eller fjernet linje (none).
+- ```font-size```: Definerer størrelsen på skrifttypen (f.eks. ```16px, 1em```).
+- ```font-family```: Vælger skrifttypen (f.eks. ```Arial, sans-serif```).
+- ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. ```bold, normal, lighter```, eller tal som ```400, 700```).
+- ```font-style```: Angiver skrå tekst (f.eks. ```italic, normal```).
+- ```text-align```: Justerer teksten inden for et element (f.eks. ```left, center, right```).
+- ```text-decoration```: Tilføjer linjer som understregning (```underline```), overstregning (```line-through```), eller fjernet linje (```none```).
 - ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
 - ```letter-spacing```: Bestemmer afstanden mellem bogstaver.
 - ```word-spacing```: Bestemmer afstanden mellem ord.
 
 **Farve og Baggrund**
 - ```background-color```: Indstiller baggrundsfarven på et element.
-- ```background-image```: Tilføjer et baggrundsbillede (f.eks. url('billede.jpg')).
-- ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (repeat, no-repeat).
-- ```background-size```: Definerer størrelsen på baggrundsbilledet (cover, contain, specifikke værdier som 100px).
-- ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. center, top left).
-- ```opacity```: Indstiller gennemsigtigheden af elementet (0 for helt gennemsigtig, 1 for helt uigennemsigtig).
+- ```background-image```: Tilføjer et baggrundsbillede (f.eks. ```url('billede.jpg')```).
+- ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (```repeat, no-repeat```).
+- ```background-size```: Definerer størrelsen på baggrundsbilledet (```cover, contain```, specifikke værdier som ```100px```).
+- ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. ```center, top left```).
+- ```opacity```: Indstiller gennemsigtigheden af elementet (```0``` for helt gennemsigtig, ```1``` for helt uigennemsigtig).
 
 **Kant og Ramme (Border)**
 - ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
