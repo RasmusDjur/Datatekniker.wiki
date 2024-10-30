@@ -130,3 +130,35 @@ p::first-line {
 ```
 Her bliver den første linje i et ```<p>```-element kursiv.
 
+## Attributvælgere
+**[attribut]: Vælger elementer, der har en bestemt attribut.
+```css
+input[type="text"] {
+  background-color: red;
+}
+```
+Her får alle ```<input>```-felter med ```type="text"``` en rød baggrund.
+
+**[attribut^="værdi"]: Vælger elementer, hvis attributværdi starter med en bestemt streng.
+```css
+a[href^="https"] {
+  color: green;
+}
+```
+Her bliver alle link, der starter med ```https```, grønne.
+
+**[attribut$="værdi"]: Vælger elementer, hvis attributværdi slutter med en bestemt string.
+```css
+img[scr$=".jpg"] {
+  border: 2 px solid black;
+}
+```
+Her får alle billeder med ```.jpeg``` i deres ```src``` en sort kant.
+
+**[attribut*="værdi"]**: Vælger elementer, hvis attributværdi indholder en bestemt string.
+```css
+a[href*="example"] {
+  color: purple;
+}
+```
+Her bliver alle links, der inholder ```example``` i deres URL, lilla.
