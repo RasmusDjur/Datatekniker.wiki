@@ -82,4 +82,16 @@ h1 ~ p {
 ```
 Her vil alle ```<p>```-elementer, som er søskende til et ```<h1>```, blive lilla.
 
-**```:hover```**
+**```:hover```**: Anvendes, når en bruger holder musen over et element.
+```css
+a:hover {
+  color: red;
+}
+Her vil links (````<a>```) blive røde, når man holder musen over dem.
+
+**```:not(selector)```**: Vælger alle elementer, der ikke matcher en bestemt selector.
+```css
+div:not(.undtagelse) {
+  background-color: yellow;
+}
+```
