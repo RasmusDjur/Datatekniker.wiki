@@ -177,3 +177,11 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 - ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
 - ```letter-spacing```: Bestemmer afstanden mellem bogstaver.
 - ```word-spacing```: Bestemmer afstanden mellem ord.
+
+**Farve og Baggrund**
+- ```background-color```: Indstiller baggrundsfarven på et element.
+- ```background-image```: Tilføjer et baggrundsbillede (f.eks. url('billede.jpg')).
+- ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (repeat, no-repeat).
+- ```background-size```: Definerer størrelsen på baggrundsbilledet (cover, contain, specifikke værdier som 100px).
+- ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. center, top left).
+- ```opacity```: Indstiller gennemsigtigheden af elementet (0 for helt gennemsigtig, 1 for helt uigennemsigtig).
