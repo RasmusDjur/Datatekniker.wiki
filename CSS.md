@@ -204,8 +204,39 @@ En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et
 
 **Positionering og Justering**
 - ```position```: Bestemmer positionstypen (```static, relative, absolute, fixed, sticky```).
-- ```top, right, bottom, left```: Bruges sammen med position til at placere elementet i forhold til forælder eller viewport.
-- ```display```: Bestemmer, hvordan elementet skal vises (block, inline, flex, grid, none).
-- ```float```: Bruges til at flyde et element til venstre eller højre (left, right).
-- ```clear```: Bestemmer, hvilke floats et element ikke må placeres ved siden af (left, right, both).
+- ```top, right, bottom, left```: Bruges sammen med ```position``` til at placere elementet i forhold til forælder eller viewport.
+- ```display```: Bestemmer, hvordan elementet skal vises (```block, inline, flex, grid, none```).
+- ```float```: Bruges til at flyde et element til venstre eller højre (```left, right```).
+- ```clear```: Bestemmer, hvilke floats et element ikke må placeres ved siden af (```left, right, both```).
 - ```z-index```: Styrer lagrækkefølgen for overlappende elementer (højere værdi vises øverst).
+
+**Fleksibelt Layout (Flexbox)**
+- ```display: flex```: Angiver, at elementet skal bruge flexbox-layout.
+- ```flex-direction```: Bestemmer, hvordan flex-elementerne placeres (```row, column```).
+- ```justify-content```: Justerer placeringen af flex-elementer på hovedaksen (```flex-start, center, space-between```).
+- ```align-items```: Justerer flex-elementerne på tværaksen (```flex-start, center, stretch```).
+- ```flex-wrap```: Tillader, at flex-elementer bryder linjen (```wrap, nowrap```).
+
+**Gitterlayout (Grid)**
+- ```display```: grid: Angiver, at elementet skal bruge grid-layout.
+- ```grid-template-columns```: Definerer kolonneopsætningen i gitteret (f.eks. ```1fr 2fr```).
+- ```grid-template-rows```: Definerer rækkeopsætningen i gitteret (f.eks. ```100px 200px```).
+- ```gap```: Angiver afstand mellem grid-elementer.
+- ```justify-items og align-items```: Justerer placeringen af elementer i grid-cellerne.
+
+**Transformation og Animation**
+- ```transform```: Anvender transformationer som rotation eller skalering (f.eks. ```rotate(45deg), scale(1.5)```).
+- ```transition```: Giver mulighed for jævne overgange af properties (f.eks. ```transition: all 0.3s ease```).
+- ```animation```: Tilføjer animationer til elementet.
+- ```animation-name``` & ```animation-duration```: Specificerer animationens navn og varighed.
+
+**Interaktivitet og Pseudo-klasser**
+- ```:hover```: Angiver style, når musen holdes over elementet.
+- ```:focus```: Style for elementer, når de er i fokus (bruges ofte til inputfelter).
+- ```:active```: Style for elementer, når de klikkes på.
+- ```:nth-child(n)```: Vælger element baseret på dets position blandt søskende (f.eks. ```:nth-child(2)```).
+
+**Andet**
+- ```overflow```: Bestemmer, hvordan indhold, der går ud over elementets kant, håndteres (```visible, hidden, scroll, auto```).
+- ```cursor```: Bestemmer musemarkørens udseende, når den er over elementet (```pointer, default, text```).
+- ```visibility```: Skjuler eller viser et element uden at ændre layoutet (```visible, hidden```).
