@@ -167,8 +167,8 @@ Her bliver alle links, der inholder ```example``` i deres URL, lilla.
 En property (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
 
 **Tekst og Skrifttype**
--```color```: Sætter farven på teksten.
--```font-size```: Definerer størrelsen på skrifttypen (f.eks. 16px, 1em).
+- ```color```: Sætter farven på teksten.
+- ```font-size```: Definerer størrelsen på skrifttypen (f.eks. 16px, 1em).
 -```font-family```: Vælger skrifttypen (f.eks. Arial, sans-serif).
 -```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. bold, normal, lighter, eller tal som 400, 700).
 -```font-style```: Angiver skrå tekst (f.eks. italic, normal).
