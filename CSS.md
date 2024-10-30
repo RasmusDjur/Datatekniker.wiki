@@ -29,7 +29,7 @@ h1 {
   font-size: 20px;
 }
 ```
-**HTML**:
+HTML:
 ```html
 <p class="minKlasse"></p>
 ```  
@@ -43,4 +43,11 @@ HTML:
 ```html
 <div id="mitID">Dette er en div med ID.</div>
 ``` 
+**Univerel-vælger(```*```): Gælder for alle elementer på siden.
+```css
+*{
+  margin: 0;
+  padding: 0;
+}
+```
 
