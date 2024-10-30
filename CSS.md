@@ -1,3 +1,4 @@
+## Grundlæggende CSS-syntaks
 CSS bruges til at style HTML-elementer og består typisk af en selector, en property, og en value. 
 Syntaksen ser således ud: 
 ```css
@@ -14,4 +15,7 @@ p {
 ```
 
 Her bliver alle ```<p>```-elementer farvet blå.
+
+## CSS-Selectors
+**Elementvælger**: Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 
