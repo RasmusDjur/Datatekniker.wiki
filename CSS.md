@@ -16,6 +16,88 @@ p {
 
 Her bliver alle ```<p>```-elementer farvet blå.
 
+# Properties & Values
+**Hvad er en Property?**
+En **property** (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
+
+**Hvad er en Value?**
+En **value** (værdi) er den specifikke indstilling, som du anvender på en property. Den fortæller browseren præcis, hvordan property'en skal anvendes. Values kan være farver, tal, længder, procentdele eller andre specifikke værdier, afhængigt af hvilken property de er knyttet til.
+
+**Tekst og Skrifttype**
+- ```color```: Sætter farven på teksten (f.eks. ```green, #ffffff, rgb(255,250,0).```
+- ```font-size```: Definerer størrelsen på skrifttypen (f.eks. ```16px, 1em```).
+- ```font-family```: Vælger skrifttypen (f.eks. ```Arial, sans-serif```).
+- ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. ```bold, normal, lighter```, eller tal som ```400, 700```).
+- ```font-style```: Angiver skrå tekst (f.eks. ```italic, normal```).
+- ```text-align```: Justerer teksten inden for et element (f.eks. ```left, center, right```).
+- ```text-decoration```: Tilføjer linjer som understregning (```underline```), overstregning (```line-through```), eller fjernet linje (```none```).
+- ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
+- ```letter-spacing```: Bestemmer afstanden mellem bogstaver (f.eks. ```1px, 0.05em```).
+- ```word-spacing```: Bestemmer afstanden mellem ord (f.eks. ```2px, 0.2em```).
+
+**Farve og Baggrund**
+- ```background-color```: Indstiller baggrundsfarven på et element (f.eks. ```lightblue, #f0f0f0, rgba(255,255,255,0.8)```).
+- ```background-image```: Tilføjer et baggrundsbillede (f.eks. ```url('billede.jpg')```).
+- ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (```repeat, no-repeat```).
+- ```background-size```: Definerer størrelsen på baggrundsbilledet (```cover, contain```, specifikke værdier som ```100px```).
+- ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. ```center, top left```).
+- ```opacity```: Indstiller gennemsigtigheden af elementet (```0``` for helt gennemsigtig, ```1``` for helt uigennemsigtig).
+
+**Kant og Ramme (Border)**
+- ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
+- ```border-width```: Sætter bredden af kanten (f.eks. ```1px, 2px, 5px```).
+- ```border-style```: Definerer kantens stil (f.eks. ```solid, dashed, dotted```).
+- ```border-color```: Angiver kantens farve (f.eks. ```black, #cccccc, rgb(200, 100, 50)```).
+- ```border-radius```: Skaber afrundede hjørner (f.eks. ```5px, 50%``` for cirkelform).
+
+**Layout og Boksmodel**
+- ```margin```: Tilføjer afstand uden for elementet. Kan specificeres individuelt som ```margin-top```, ```margin-right```, ```margin-bottom```, ```margin-left```.
+- ```padding```: Tilføjer afstand inde i elementet. Kan også specificeres som ```padding-top```, ```padding-right```, osv.
+- ```width```: Definerer bredden på et element (f.eks. ```100px, 50%, auto```).
+- ```height```: Definerer højden på et element (f.eks. ```200px, 75%, auto```).
+- ```max-width og max-height```: Sætter maksimal bredde og højde på et element (f.eks. ```500px, 100vh```).
+- ```min-width og min-height```: Sætter minimal bredde og højde på et element (f.eks. ```150px, 30vh```).
+- ```box-sizing```: Bestemmer, hvordan bredde og højde beregnes (f.eks. ```content-box``` eller ```border-box```).
+
+**Positionering og Justering**
+- ```position```: Bestemmer positionstypen (```static, relative, absolute, fixed, sticky```).
+- ```top, right, bottom, left```: Bruges sammen med ```position``` til at placere elementet i forhold til forælder eller viewport.
+- ```display```: Bestemmer, hvordan elementet skal vises (```block, inline, flex, grid, none```).
+- ```float```: Bruges til at flyde et element til venstre eller højre (```left, right```).
+- ```clear```: Bestemmer, hvilke floats et element ikke må placeres ved siden af (```left, right, both```).
+- ```z-index```: Styrer lagrækkefølgen for overlappende elementer (højere værdi vises øverst).
+
+**Fleksibelt Layout (Flexbox)**
+- ```display: flex```: Angiver, at elementet skal bruge flexbox-layout.
+- ```flex-direction```: Bestemmer, hvordan flex-elementerne placeres (```row, column```).
+- ```justify-content```: Justerer placeringen af flex-elementer på hovedaksen (```flex-start, center, space-between```).
+- ```align-items```: Justerer flex-elementerne på tværaksen (```flex-start, center, stretch```).
+- ```flex-wrap```: Tillader, at flex-elementer bryder linjen (```wrap, nowrap```).
+
+**Gitterlayout (Grid)**
+- ```display```: grid: Angiver, at elementet skal bruge grid-layout.
+- ```grid-template-columns```: Definerer kolonneopsætningen i gitteret (f.eks. ```1fr 2fr```).
+- ```grid-template-rows```: Definerer rækkeopsætningen i gitteret (f.eks. ```100px 200px```).
+- ```gap```: Angiver afstand mellem grid-elementer.
+- ```justify-items og align-items```: Justerer placeringen af elementer i grid-cellerne.
+
+**Transformation og Animation**
+- ```transform```: Anvender transformationer som rotation eller skalering (f.eks. ```rotate(45deg), scale(1.5)```).
+- ```transition```: Giver mulighed for jævne overgange af properties (f.eks. ```transition: all 0.3s ease```).
+- ```animation```: Tilføjer animationer til elementet.
+- ```animation-name``` & ```animation-duration```: Specificerer animationens navn og varighed.
+
+**Interaktivitet og Pseudo-klasser**
+- ```:hover```: Angiver style, når musen holdes over elementet.
+- ```:focus```: Style for elementer, når de er i fokus (bruges ofte til inputfelter).
+- ```:active```: Style for elementer, når de klikkes på.
+- ```:nth-child(n)```: Vælger element baseret på dets position blandt søskende (f.eks. ```:nth-child(2)```).
+
+**Andet**
+- ```overflow```: Bestemmer, hvordan indhold, der går ud over elementets kant, håndteres (```visible, hidden, scroll, auto```).
+- ```cursor```: Bestemmer musemarkørens udseende, når den er over elementet (```pointer, default, text```).
+- ```visibility```: Skjuler eller viser et element uden at ændre layoutet (```visible, hidden```).
+
 # Selector
 **Element**: Stiler specifikke HTML-elementer, f.eks. ```p```, ```h1```, ```div```.
 ```css
@@ -162,85 +244,3 @@ a[href*="example"] {
 }
 ```
 Her bliver alle links, der inholder ```example``` i deres URL, lilla.
-
-# Properties & Values
-**Hvad er en Property?**
-En **property** (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
-
-**Hvad er en Value?**
-En **value** (værdi) er den specifikke indstilling, som du anvender på en property. Den fortæller browseren præcis, hvordan property'en skal anvendes. Values kan være farver, tal, længder, procentdele eller andre specifikke værdier, afhængigt af hvilken property de er knyttet til.
-
-**Tekst og Skrifttype**
-- ```color```: Sætter farven på teksten (f.eks. ```green, #ffffff, rgb(255,250,0).```
-- ```font-size```: Definerer størrelsen på skrifttypen (f.eks. ```16px, 1em```).
-- ```font-family```: Vælger skrifttypen (f.eks. ```Arial, sans-serif```).
-- ```font-weight```: Sætter tykkelsen på skrifttypen (f.eks. ```bold, normal, lighter```, eller tal som ```400, 700```).
-- ```font-style```: Angiver skrå tekst (f.eks. ```italic, normal```).
-- ```text-align```: Justerer teksten inden for et element (f.eks. ```left, center, right```).
-- ```text-decoration```: Tilføjer linjer som understregning (```underline```), overstregning (```line-through```), eller fjernet linje (```none```).
-- ```line-height```: Definerer højden af tekstlinjen, ofte brugt til at justere afstand mellem linjer.
-- ```letter-spacing```: Bestemmer afstanden mellem bogstaver (f.eks. ```1px, 0.05em```).
-- ```word-spacing```: Bestemmer afstanden mellem ord (f.eks. ```2px, 0.2em```).
-
-**Farve og Baggrund**
-- ```background-color```: Indstiller baggrundsfarven på et element (f.eks. ```lightblue, #f0f0f0, rgba(255,255,255,0.8)```).
-- ```background-image```: Tilføjer et baggrundsbillede (f.eks. ```url('billede.jpg')```).
-- ```background-repeat```: Angiver, om baggrundsbilledet skal gentages (```repeat, no-repeat```).
-- ```background-size```: Definerer størrelsen på baggrundsbilledet (```cover, contain```, specifikke værdier som ```100px```).
-- ```background-position```: Justerer placeringen af baggrundsbilledet (f.eks. ```center, top left```).
-- ```opacity```: Indstiller gennemsigtigheden af elementet (```0``` for helt gennemsigtig, ```1``` for helt uigennemsigtig).
-
-**Kant og Ramme (Border)**
-- ```border```: En kort form for at definere alle border-egenskaber på én gang (```border: 1px solid black;```).
-- ```border-width```: Sætter bredden af kanten (f.eks. ```1px, 2px, 5px```).
-- ```border-style```: Definerer kantens stil (f.eks. ```solid, dashed, dotted```).
-- ```border-color```: Angiver kantens farve (f.eks. ```black, #cccccc, rgb(200, 100, 50)```).
-- ```border-radius```: Skaber afrundede hjørner (f.eks. ```5px, 50%``` for cirkelform).
-
-**Layout og Boksmodel**
-- ```margin```: Tilføjer afstand uden for elementet. Kan specificeres individuelt som ```margin-top```, ```margin-right```, ```margin-bottom```, ```margin-left```.
-- ```padding```: Tilføjer afstand inde i elementet. Kan også specificeres som ```padding-top```, ```padding-right```, osv.
-- ```width```: Definerer bredden på et element (f.eks. ```100px, 50%, auto```).
-- ```height```: Definerer højden på et element (f.eks. ```200px, 75%, auto```).
-- ```max-width og max-height```: Sætter maksimal bredde og højde på et element (f.eks. ```500px, 100vh```).
-- ```min-width og min-height```: Sætter minimal bredde og højde på et element (f.eks. ```150px, 30vh```).
-- ```box-sizing```: Bestemmer, hvordan bredde og højde beregnes (f.eks. ```content-box``` eller ```border-box```).
-
-**Positionering og Justering**
-- ```position```: Bestemmer positionstypen (```static, relative, absolute, fixed, sticky```).
-- ```top, right, bottom, left```: Bruges sammen med ```position``` til at placere elementet i forhold til forælder eller viewport.
-- ```display```: Bestemmer, hvordan elementet skal vises (```block, inline, flex, grid, none```).
-- ```float```: Bruges til at flyde et element til venstre eller højre (```left, right```).
-- ```clear```: Bestemmer, hvilke floats et element ikke må placeres ved siden af (```left, right, both```).
-- ```z-index```: Styrer lagrækkefølgen for overlappende elementer (højere værdi vises øverst).
-
-**Fleksibelt Layout (Flexbox)**
-- ```display: flex```: Angiver, at elementet skal bruge flexbox-layout.
-- ```flex-direction```: Bestemmer, hvordan flex-elementerne placeres (```row, column```).
-- ```justify-content```: Justerer placeringen af flex-elementer på hovedaksen (```flex-start, center, space-between```).
-- ```align-items```: Justerer flex-elementerne på tværaksen (```flex-start, center, stretch```).
-- ```flex-wrap```: Tillader, at flex-elementer bryder linjen (```wrap, nowrap```).
-
-**Gitterlayout (Grid)**
-- ```display```: grid: Angiver, at elementet skal bruge grid-layout.
-- ```grid-template-columns```: Definerer kolonneopsætningen i gitteret (f.eks. ```1fr 2fr```).
-- ```grid-template-rows```: Definerer rækkeopsætningen i gitteret (f.eks. ```100px 200px```).
-- ```gap```: Angiver afstand mellem grid-elementer.
-- ```justify-items og align-items```: Justerer placeringen af elementer i grid-cellerne.
-
-**Transformation og Animation**
-- ```transform```: Anvender transformationer som rotation eller skalering (f.eks. ```rotate(45deg), scale(1.5)```).
-- ```transition```: Giver mulighed for jævne overgange af properties (f.eks. ```transition: all 0.3s ease```).
-- ```animation```: Tilføjer animationer til elementet.
-- ```animation-name``` & ```animation-duration```: Specificerer animationens navn og varighed.
-
-**Interaktivitet og Pseudo-klasser**
-- ```:hover```: Angiver style, når musen holdes over elementet.
-- ```:focus```: Style for elementer, når de er i fokus (bruges ofte til inputfelter).
-- ```:active```: Style for elementer, når de klikkes på.
-- ```:nth-child(n)```: Vælger element baseret på dets position blandt søskende (f.eks. ```:nth-child(2)```).
-
-**Andet**
-- ```overflow```: Bestemmer, hvordan indhold, der går ud over elementets kant, håndteres (```visible, hidden, scroll, auto```).
-- ```cursor```: Bestemmer musemarkørens udseende, når den er over elementet (```pointer, default, text```).
-- ```visibility```: Skjuler eller viser et element uden at ændre layoutet (```visible, hidden```).
