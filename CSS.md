@@ -43,7 +43,7 @@ HTML:
 ```html
 <div id="mitID">Dette er en div med ID.</div>
 ``` 
-**Univerel-vælger(```*```): Gælder for alle elementer på siden.
+**Universel-vælger**(```*```): Gælder for alle elementer på siden.
 ```css
 *{
   margin: 0;
