@@ -32,5 +32,15 @@ h1 {
 **HTML**:
 ```html
 <p class="minKlasse"></p>
-```   
+```  
+**ID-vælger**: Markeres med et hashtag ```#``` og bruges til at style et specifikt element med et unikt ID.
+```css
+#mitID{
+  background-color: yellow;
+}
+```
+HTML:
+```html
+<div id="mitID">Dette er en div med ID.</div>
+``` 
 
