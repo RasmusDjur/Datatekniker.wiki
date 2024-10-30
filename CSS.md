@@ -63,7 +63,9 @@ Her får alle ```<h1>```,```<h2>```og```<h3>```-elementer farven navy.
 div p {
   color: blue;
 }
+```
 Her vil alle ´´´´<p>´´´-elementer inde i et ´´´div´´´-element blive blå.
+
 **Nabo**(```element1 + element2```): Vælger et element, der kommer direkte efter et bestemt element.
 ```css
 h1 + p {
