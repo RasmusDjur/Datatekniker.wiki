@@ -11,4 +11,7 @@ Eksempel:
 p {
   color: blue;
 }
+```
+
+Her bliver alle ```<p>```-elementer farvet blå.
 
