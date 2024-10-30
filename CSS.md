@@ -168,7 +168,7 @@ Her bliver alle links, der inholder ```example``` i deres URL, lilla.
 En **property** (egenskab) er en bestemt styling-attribut, som du kan anvende på et HTML-element for at ændre udseendet eller layoutet. Properties er CSS-sprogets byggesten og definerer, hvad der skal ændres eller styles.
 
 **Hvad er en Value?**
-En value (værdi) er den specifikke indstilling, som du anvender på en property. Den fortæller browseren præcis, hvordan property'en skal anvendes. Values kan være farver, tal, længder, procentdele eller andre specifikke værdier, afhængigt af hvilken property de er knyttet til.
+En **value** (værdi) er den specifikke indstilling, som du anvender på en property. Den fortæller browseren præcis, hvordan property'en skal anvendes. Values kan være farver, tal, længder, procentdele eller andre specifikke værdier, afhængigt af hvilken property de er knyttet til.
 
 **Tekst og Skrifttype**
 - ```color```: Sætter farven på teksten (f.eks. ```green, #ffffff, rgb(255,250,0).```
