@@ -37,3 +37,9 @@ Comparison operators used with the WHERE clause are:
 >= greater than or equal to
 <= less than or equal to
 ```
+
+% is a wildcard character that matches zero or more missing characters in the pattern. For example:
+```
+A% matches all movies with names that begin with letter ‘A’
+%a matches all movies that end with ‘a’
+```
