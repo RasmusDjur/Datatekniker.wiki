@@ -67,3 +67,9 @@ Preview: Docs Loading link description
 Se_en represents a pattern with a wildcard character.
 
 The ```_``` means you can substitute any individual character here without breaking the pattern. The names Seven and Se7en both match this pattern.
+
+Similar to AND, the OR operator can also be used to combine multiple conditions in [WHERE], but there is a fundamental difference:
+
+
+[AND] operator displays a row if all the conditions are true.
+[OR] operator displays a row if any condition is true.
