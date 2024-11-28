@@ -27,3 +27,12 @@ Preview: Docs Loading link description
 Preview: Docs Loading link description
 [Constraints](https://www.codecademy.com/resources/docs/sql/constraints?page_ref=catalog)
  add information about how a column can be used.
+
+Comparison operators used with the WHERE clause are:
+
+= equal to
+!= not equal to
+> greater than
+< less than
+>= greater than or equal to
+<= less than or equal to
