@@ -29,10 +29,11 @@ Preview: Docs Loading link description
  add information about how a column can be used.
 
 Comparison operators used with the WHERE clause are:
-
+```
 = equal to
 != not equal to
 > greater than
 < less than
 >= greater than or equal to
 <= less than or equal to
+```
