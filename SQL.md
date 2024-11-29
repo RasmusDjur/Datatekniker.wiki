@@ -73,3 +73,33 @@ Similar to AND, the OR operator can also be used to combine multiple conditions 
 
 [AND] operator displays a row if all the conditions are true.
 [OR] operator displays a row if any condition is true.
+
+Let’s summarize what we’ve learned so far:
+
+Preview: Docs Returns all rows that have matching values in both tables and omits non-matching rows.
+[JOIN](https://www.codecademy.com/resources/docs/sql/commands/inner-join?page_ref=catalog)
+ will combine rows from different tables if the join condition is true.
+
+Preview: Docs Combines matching rows with rows from the left-side table.
+[LEFT JOIN](https://www.codecademy.com/resources/docs/sql/commands/left-join?page_ref=catalog)
+ will return every row in the left table, and if the join condition is not met, NULL values are used to fill in the columns from the right table.
+
+Preview: Docs Primary keys are special columns used to uniquely identify each row of a table in SQL.
+[Primary key](https://www.codecademy.com/resources/docs/sql/primary-keys?page_ref=catalog)
+ is a column that serves a unique identifier for the rows in the table.
+
+Preview: Docs Primary keys are special columns used to uniquely identify each row of a table in SQL.
+[Foreign key](https://www.codecademy.com/resources/docs/sql/primary-keys?page_ref=catalog)
+ is a column that contains the primary key to another table.
+
+Preview: Docs Loading link description
+[CROSS JOIN](https://www.codecademy.com/resources/docs/sql/joins?page_ref=catalog)
+ lets us combine all rows of one table with all rows of another table.
+
+Preview: Docs Loading link description
+[UNION](https://www.codecademy.com/resources/docs/sql/commands/union?page_ref=catalog)
+ stacks one dataset on top of another.
+
+Preview: Docs Loading link description
+[WITH](https://www.codecademy.com/resources/docs/sql/commands/with?page_ref=catalog)
+ allows us to define one or more temporary tables that can be used in the final query.
