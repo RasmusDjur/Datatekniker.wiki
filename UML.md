@@ -13,3 +13,16 @@ Static diagrams show the structure of the system and its parts on different abst
 * Package Diagram
 * Composite Structure Diagram
 * Profile Diagram
+
+Dynamic diagrams
+Dynamic diagrams show the relationships and interactions between different actors or objects. They show the dynamic behaviour of the system and the changes to the system itself. The dynamic diagrams are:
+
+* Use Case Diagram
+* Activity Diagram
+* State Machine Diagram
+* Sequence Diagram
+* Communication Diagram
+* Interaction Overview Diagram
+* Timing Diagram
+
+![image](https://github.com/user-attachments/assets/ee9516f7-bd75-487e-b678-f1888638c947)
