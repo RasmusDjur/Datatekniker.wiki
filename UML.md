@@ -37,3 +37,25 @@ This might be pretty dependent of your needs and position inside of a company. I
 The Class Diagram is by far the most used one of these. It consists of different boxes that contain the class name, some attributes and methods if there are any. All these fields can have special annotation like the access configuration. This class diagram should contain the most important things of a good class diagram.
 
 ![image](https://github.com/user-attachments/assets/ee9516f7-bd75-487e-b678-f1888638c947)
+
+### Object Diagram
+An Object diagram is more or less a class diagram with concrete values in it.
+
+![image](https://github.com/user-attachments/assets/a27d3164-e007-4846-8649-269dafc83128)
+
+### UseCase Diagram
+The UseCase diagram is the first dynamic diagram in my list. It shows the different actors of a system and what they can do.
+
+![image](https://github.com/user-attachments/assets/d5229613-1428-4079-a886-9ef3e6eb32c1)
+
+In this example Max and the CI Build System are the actors. The actors always need to be outside the system itself. The blue and purple ovals are the actions that these actors can perform. They are connected with black lines to the corresponding actor. The <<include>> arrow defines a dependency for a thing to happen after another.
+
+Or in code: A function that calls another function in its body.
+
+### Activity Diagram
+The activity diagram shows pretty mouch the same stuff as the UseCase diagram, but has also the opportunity to add if statements to its actions. I even think it is a way easier diagram to understand the basics of a system.
+
+![image](https://github.com/user-attachments/assets/8f5020f8-584d-491d-aa91-01c37225c4ae)
+
+This diagram has a start and an endpoint. You can see exactly where the actions get triggered and when what gets executed. In this diagram, you can also see when and why stuff gets executed.
+
