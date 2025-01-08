@@ -12,18 +12,10 @@ A statement is a string of characters that the database recognizes as a valid co
 
 Every SQL query will begin with the SELECT command to fetch data from one or more tables.
 [SELECT] queries data from a table.
-Preview: Docs Adds, deletes, modifies or changes the data type of a column in a table.
-[ALTER TABLE](https://www.codecademy.com/resources/docs/sql/commands/alter-table?page_ref=catalog)
- changes an existing table.
-Preview: Docs Loading link description
-[UPDATE](https://www.codecademy.com/resources/docs/sql/commands/update?page_ref=catalog)
- edits a row in a table.
-Preview: Docs Loading link description
-[DELETE FROM](https://www.codecademy.com/resources/docs/sql/commands/delete?page_ref=catalog)
- deletes rows from a table.
-Preview: Docs Loading link description
-[Constraints](https://www.codecademy.com/resources/docs/sql/constraints?page_ref=catalog)
- add information about how a column can be used.
+[ALTER TABLE] changes an existing table.
+[UPDATE] edits a row in a table.
+[DELETE FROM] deletes rows from a table.
+[Constraints] add information about how a column can be used.
 
 Comparison operators used with the WHERE clause are:
 ```
@@ -103,3 +95,27 @@ Preview: Docs Loading link description
 Preview: Docs Loading link description
 [WITH](https://www.codecademy.com/resources/docs/sql/commands/with?page_ref=catalog)
  allows us to define one or more temporary tables that can be used in the final query.
+
+1. Primary Key (PK)
+Definition: En Primary Key (PK) er en kolonne (eller en samling af kolonner) i en tabel, som entydigt identificerer hver række i tabellen.
+
+Egenskaber:
+
+En Primary Key skal være unik. Ingen to rækker i tabellen kan have den samme værdi for en Primary Key.
+En Primary Key kan ikke have NULL-værdier. Hver række skal have en værdi for Primary Key-kolonnen.
+
+2. Foreign Key (FK)
+Definition: En Foreign Key (FK) er en kolonne (eller en samling af kolonner), der refererer til Primary Key i en anden tabel. En Foreign Key skaber en relation mellem to tabeller.
+
+Egenskaber:
+
+En Foreign Key bruges til at sikre, at data i den refererende tabel svarer til data i den refererede tabel.
+Foreign Key kan indeholde NULL-værdier, men de ikke-NULL-værdier, der er til stede, skal findes som Primary Key i den refererede tabel.
+
+3. References
+Definition: Når vi taler om References, henviser vi til den relation, som en Foreign Key skaber mellem to tabeller. Det betyder, at en tabel refererer til en anden tabel ved hjælp af en Foreign Key.
+
+Egenskaber:
+
+References sikrer, at dataene mellem de relaterede tabeller er konsistente. Når vi bruger en Foreign Key, kan vi sikre os, at vi ikke prøver at indsætte en post_nr i elev, som ikke findes i post_nr_by-tabellen.
+Det betyder, at en Foreign Key er en referencenøgle mellem tabeller, og den opretholder referentiel integritet i databasen.
