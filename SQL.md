@@ -38,9 +38,8 @@ A% matches all movies with names that begin with letter ‘A’
 %a matches all movies that end with ‘a’
 ```
 
-Preview: Docs Returns `TRUE` if its first text argument matches the wildcard pattern in its second argument.
-[LIKE](https://www.codecademy.com/resources/docs/sql/operators/like?page_ref=catalog)
- can be a useful operator when you want to compare similar values.
+Returns `TRUE` if its first text argument matches the wildcard pattern in its second argument.
+[LIKE] can be a useful operator when you want to compare similar values.
 
 The movies table contains two films with similar titles, ‘Se7en’ and ‘Seven’.
 
@@ -52,12 +51,9 @@ FROM movies
 WHERE name LIKE 'Se_en';
 
 ```
-to Clipboard
 
-LIKE is a special operator used with the 
-Preview: Docs Loading link description
-[WHERE](https://www.codecademy.com/resources/docs/sql/commands/where)
- clause to search for a specific pattern in a column.
+
+LIKE is a special operator used with the [WHERE] clause to search for a specific pattern in a column.
 
 ```name LIKE 'Se_en'``` is a condition evaluating the name column for a specific pattern.
 
@@ -73,35 +69,24 @@ Similar to AND, the OR operator can also be used to combine multiple conditions 
 
 Let’s summarize what we’ve learned so far:
 
-Preview: Docs Returns all rows that have matching values in both tables and omits non-matching rows.
-[JOIN](https://www.codecademy.com/resources/docs/sql/commands/inner-join?page_ref=catalog)
- will combine rows from different tables if the join condition is true.
+Returns all rows that have matching values in both tables and omits non-matching rows.
+[JOIN] will combine rows from different tables if the join condition is true.
 
-Preview: Docs Combines matching rows with rows from the left-side table.
-[LEFT JOIN](https://www.codecademy.com/resources/docs/sql/commands/left-join?page_ref=catalog)
- will return every row in the left table, and if the join condition is not met, NULL values are used to fill in the columns from the right table.
+Combines matching rows with rows from the left-side table.
+[LEFT JOIN] will return every row in the left table, and if the join condition is not met, NULL values are used to fill in the columns from the right table.
 
-Preview: Docs Primary keys are special columns used to uniquely identify each row of a table in SQL.
-[Primary key](https://www.codecademy.com/resources/docs/sql/primary-keys?page_ref=catalog)
- is a column that serves a unique identifier for the rows in the table.
+Primary keys are special columns used to uniquely identify each row of a table in SQL.
+[Primary key] is a column that serves a unique identifier for the rows in the table.
 
-Preview: Docs Primary keys are special columns used to uniquely identify each row of a table in SQL.
-[Foreign key](https://www.codecademy.com/resources/docs/sql/primary-keys?page_ref=catalog)
- is a column that contains the primary key to another table.
+[Foreign key] is a column that contains the primary key to another table.
 
-Preview: Docs Loading link description
-[CROSS JOIN](https://www.codecademy.com/resources/docs/sql/joins?page_ref=catalog)
- lets us combine all rows of one table with all rows of another table.
+[CROSS JOIN] lets us combine all rows of one table with all rows of another table.
 
-Preview: Docs Loading link description
-[UNION](https://www.codecademy.com/resources/docs/sql/commands/union?page_ref=catalog)
- stacks one dataset on top of another.
+[UNION] stacks one dataset on top of another.
 
-Preview: Docs Loading link description
-[WITH](https://www.codecademy.com/resources/docs/sql/commands/with?page_ref=catalog)
- allows us to define one or more temporary tables that can be used in the final query.
+[WITH] allows us to define one or more temporary tables that can be used in the final query.
 
-1. Primary Key (PK)
+### 1. Primary Key (PK)
 Definition: En Primary Key (PK) er en kolonne (eller en samling af kolonner) i en tabel, som entydigt identificerer hver række i tabellen.
 
 Egenskaber:
@@ -109,7 +94,7 @@ Egenskaber:
 En Primary Key skal være unik. Ingen to rækker i tabellen kan have den samme værdi for en Primary Key.
 En Primary Key kan ikke have NULL-værdier. Hver række skal have en værdi for Primary Key-kolonnen.
 
-2. Foreign Key (FK)
+### 2. Foreign Key (FK)
 Definition: En Foreign Key (FK) er en kolonne (eller en samling af kolonner), der refererer til Primary Key i en anden tabel. En Foreign Key skaber en relation mellem to tabeller.
 
 Egenskaber:
@@ -117,7 +102,7 @@ Egenskaber:
 En Foreign Key bruges til at sikre, at data i den refererende tabel svarer til data i den refererede tabel.
 Foreign Key kan indeholde NULL-værdier, men de ikke-NULL-værdier, der er til stede, skal findes som Primary Key i den refererede tabel.
 
-3. References
+### 3. References
 Definition: Når vi taler om References, henviser vi til den relation, som en Foreign Key skaber mellem to tabeller. Det betyder, at en tabel refererer til en anden tabel ved hjælp af en Foreign Key.
 
 Egenskaber:
