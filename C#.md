@@ -59,6 +59,45 @@ internal class MyClass
     }
 }
 ```
+### protected
+* protected means the method or variable can be accessed within the same class and in derived (child) classes.
+* Example:
+```
+class Animal 
+{
+    protected void MakeSound() 
+    {
+        Console.WriteLine("Animal sound");
+    }
+}
+
+class Dog : Animal 
+{
+    public void Bark() 
+    {
+        MakeSound(); // Can access the protected method
+        Console.WriteLine("Bark!");
+    }
+}
+```
+### abstract
+* abstract is used in an abstract class, which cannot be instantiated.
+* An abstract method must be overridden in derived classes.
+* Example:
+```
+abstract class Animal 
+{
+    public abstract void MakeSound(); // Must be implemented in a subclass
+}
+
+class Dog : Animal 
+{
+    public override void MakeSound() 
+    {
+        Console.WriteLine("Bark!");
+    }
+}
+```
 
 ### override
 * The override keyword is used to replace a method from an inherited class (a parent class).
@@ -81,4 +120,31 @@ class Dog : Animal
     }
 }
 ```
+### new
+* new is used to create an instance (object) of a class.
+* Example:
+```
+class Person 
+{
+    public string Name;
+}
 
+Person p = new Person(); // Creating a new object
+p.Name = "John";
+```
+
+### this
+* this refers to the current instance of the class.
+* It is often used to avoid naming conflicts.
+* Example:
+```
+class Person 
+{
+    private string name;
+
+    public void SetName(string name) 
+    {
+        this.name = name; // "this.name" refers to the class variable
+    }
+}
+```
