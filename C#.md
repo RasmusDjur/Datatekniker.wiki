@@ -41,7 +41,7 @@ internal class MyClass
 * The override keyword is used to replace a method from an inherited class (a parent class).
 * This is part of polymorphism, one of the key concepts of OOP.
 * Example:
-``
+```
 class Animal 
 {
     public virtual void MakeSound() 
