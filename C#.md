@@ -7,7 +7,7 @@ namespace MinApplikation
 {
     class Program 
     {
-        static void Main() 
+        static void Main(string[] args)
         {
             Console.WriteLine("Hej verden!");
         }
