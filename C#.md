@@ -23,6 +23,29 @@ namespace MinApplikation
     }
 }
 ```
+### public
+* public means the method or variable can be accessed from anywhere.
+* Example:
+```
+public class Person {
+    public string Name; // Can be accessed from outside the class
+}
+```
+
+### private
+* private means the method or variable can only be accessed within the same class.
+* Example:
+```
+class Person 
+{
+    private int age; // Cannot be accessed from outside the class
+
+    private void SetAge(int newAge) 
+    {
+        age = newAge;
+    }
+}
+```
 
 ### internal
 * internal means that a class or method can only be accessed within the same assembly (same project in Visual Studio).
