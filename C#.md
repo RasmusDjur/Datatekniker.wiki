@@ -148,3 +148,12 @@ class Person
     }
 }
 ```
+### const
+* const is used for variables that cannot change after being assigned.
+* Example:
+```
+class MathConstants 
+{
+    public const double Pi = 3.14159; // Cannot change this value
+}
+```
