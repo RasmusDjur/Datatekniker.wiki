@@ -262,7 +262,11 @@ class Program
 ___
 ## List<T>
 * In C#, List<T> is a generic collection class provided by the .NET framework that allows you to store a collection of elements of the same type. It is part of the System.Collections.Generic namespace. Unlike arrays, List<T> is dynamic, meaning it can grow or shrink in size as elements are added or removed. It also provides methods for easy access, modification, and manipulation of elements in the list.
-
+* Example
+```
+        // Create a List of integers
+        List<int> numbers = new List<int>();
+```
 ### Key Features:
 * Dynamic Size: The size of the list can change automatically as you add or remove elements.
 * Type Safety: Since it's a generic collection, List<T> ensures that only elements of the specified type T can be added.
