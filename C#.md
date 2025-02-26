@@ -341,3 +341,24 @@ myList.Sort();
 ```
 myList.Reverse();
 ```
+___
+## Stack
+* A stack is a collection that follows the LIFO (Last In, First Out) principle. This means that the last item added to the stack is the first one to be removed. Think of it like a stack of plates—when you add a new plate, it goes on top, and when you take one off, you remove the top plate first.
+___
+## Dictionary
+* A Dictionary in C# is a collection that stores key-value pairs. Each key is unique and maps to a specific value, allowing for fast lookups, additions, and deletions. Dictionaries are useful when you need to quickly retrieve values based on a unique identifier.
+```
+class Program
+{
+    static void Main()
+    {
+        Dictionary<string, int> ages = new Dictionary<string, int>
+        {
+            { "Alice", 25 }, { "Bob", 30 }
+        };
+
+        Console.WriteLine(ages["Alice"]); // Outputs: 25
+    }
+}
+```
+___
