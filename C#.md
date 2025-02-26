@@ -5,9 +5,9 @@
 * A class is a blueprint for creating objects.
 * It defines what properties (variables) and methods (functions) an object can have.
 * Example:
-### Static
+### static
 * static means the method or variable belongs to the class itself, not an object of the class.
-### Void
+### void
 * The method does not return a value.
 * When to Use void: You would typically use void when the method's purpose is to perform an action, rather than to compute and return a value. This is common for methods that modify the state of an object, print output, or interact with external systems, but don't need to return anything to the caller.
 * When Not to Use void: You should not use void if the method needs to return data to the calling code. In this case, the method should return a specific type, such as int, string, bool, etc., depending on what data you want to send back.
