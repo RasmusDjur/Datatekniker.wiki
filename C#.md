@@ -187,13 +187,24 @@ class Car
 }
 ```
 
-### The try and catch Keywords:
-* The try and catch keywords are used to handle exceptions in C#. An exception is an error that occurs during the execution of the program. The try block contains code that might throw an exception, and the catch block defines how to handle it. This mechanism ensures that a program can continue running even if an error occurs.
+### The try, catch, and throw Keywords:
+The try, catch, and throw keywords are used together to handle and raise exceptions in C#. An exception is an error that occurs during the execution of the program.
+
+* try block contains the code that might throw an exception.
+* catch block defines how to handle the exception if it occurs.
+* throw keyword is used to explicitly raise an exception. It allows you to signal that something has gone wrong, either by creating a new exception or by re-throwing an existing one.
 
 * Just like the override keyword allows a derived class to replace a method from a parent class, try and catch allow us to handle errors in a specific way, preventing them from disrupting the entire program flow.
+
+When to Use throw:
+* Throwing an Exception: You can use throw to raise an exception when something goes wrong. This is commonly used for input validation or when some business rule fails.
+* Re-throwing an Exception: You can also use throw to re-throw an exception after catching it, to allow further handling by higher levels of your program.
+
 * Example
 
 ```
+using System;
+
 class Program
 {
     static void Main()
@@ -212,6 +223,29 @@ class Program
         {
             // Handle any other general exceptions
             Console.WriteLine("General error: " + ex.Message);
+        }
+        
+        try
+        {
+            // Example of throwing an exception manually
+            ValidateAge(-1);  // This will throw a custom exception
+        }
+        catch (ArgumentOutOfRangeException ex)
+        {
+            Console.WriteLine("Caught exception: " + ex.Message);  // Handle the thrown exception
+        }
+    }
+
+    static void ValidateAge(int age)
+    {
+        if (age < 0)
+        {
+            // Throw an exception when the age is invalid
+            throw new ArgumentOutOfRangeException("age", "Age cannot be negative.");
+        }
+        else
+        {
+            Console.WriteLine("Age is valid.");
         }
     }
 }
