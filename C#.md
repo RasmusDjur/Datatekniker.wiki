@@ -1,6 +1,7 @@
 ### Namespace
 * A namespace is used to organize code and prevent naming conflicts.
 * It acts like a "folder" for classes and methods.
+___
 ### Class
 * A class is a blueprint for creating objects.
 * It defines what properties (variables) and methods (functions) an object can have.
