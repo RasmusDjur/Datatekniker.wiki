@@ -6,12 +6,15 @@ ___
 * A class is a blueprint for creating objects.
 * It defines what properties (variables) and methods (functions) an object can have.
 * Example:
+___
 ### static
 * static means the method or variable belongs to the class itself, not an object of the class.
+___
 ### void
 * The method does not return a value.
 * When to Use void: You would typically use void when the method's purpose is to perform an action, rather than to compute and return a value. This is common for methods that modify the state of an object, print output, or interact with external systems, but don't need to return anything to the caller.
 * When Not to Use void: You should not use void if the method needs to return data to the calling code. In this case, the method should return a specific type, such as int, string, bool, etc., depending on what data you want to send back.
+___
 ### Main
 * It is the first method that runs when the program starts.
 ```
@@ -26,6 +29,7 @@ namespace MinApplikation
     }
 }
 ```
+___
 ### public
 * public means the method or variable can be accessed from anywhere.
 * Example:
@@ -34,7 +38,7 @@ public class Person {
     public string Name; // Can be accessed from outside the class
 }
 ```
-
+___
 ### private
 * private means the method or variable can only be accessed within the same class.
 * Example:
@@ -49,7 +53,7 @@ class Person
     }
 }
 ```
-
+___
 ### internal
 * internal means that a class or method can only be accessed within the same assembly (same project in Visual Studio).
 * Example:
@@ -62,6 +66,7 @@ internal class MyClass
     }
 }
 ```
+___
 ### protected
 * protected means the method or variable can be accessed within the same class and in derived (child) classes.
 * Example:
@@ -83,6 +88,7 @@ class Dog : Animal
     }
 }
 ```
+___
 ### abstract
 * abstract is used in an abstract class, which cannot be instantiated.
 * An abstract method must be overridden in derived classes.
@@ -101,7 +107,7 @@ class Dog : Animal
     }
 }
 ```
-
+___
 ### override
 * The override keyword is used to replace a method from an inherited class (a parent class).
 * This is part of polymorphism, one of the key concepts of OOP.
@@ -123,6 +129,7 @@ class Dog : Animal
     }
 }
 ```
+___
 ### new
 * new is used to create an instance (object) of a class.
 * Example:
@@ -135,7 +142,7 @@ class Person
 Person p = new Person(); // Creating a new object
 p.Name = "John";
 ```
-
+___
 ### this
 * this refers to the current instance of the class.
 * It is often used to avoid naming conflicts.
@@ -151,6 +158,7 @@ class Person
     }
 }
 ```
+___
 ### const
 * const is used for variables that cannot change after being assigned.
 * Example:
@@ -160,7 +168,7 @@ class MathConstants
     public const double Pi = 3.14159; // Cannot change this value
 }
 ```
-
+___
 ### Constructor
 * A constructor is a special method used to initialize objects. It is automatically called when an object of a class is created.
 
@@ -187,7 +195,7 @@ class Car
     }
 }
 ```
-
+___
 ### try, catch, and throw
 The try, catch, and throw keywords are used together to handle and raise exceptions in C#. An exception is an error that occurs during the execution of the program.
 
@@ -251,3 +259,4 @@ class Program
     }
 }
 ```
+___
