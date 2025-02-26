@@ -260,6 +260,33 @@ class Program
 }
 ```
 ___
+## Array
+* An array in C# is a fixed-size collection that can hold multiple elements of the same type. Arrays allow you to store and access data using an index. The index is zero-based, meaning the first element in the array is accessed with index 0
+## Key Characteristics of Arrays:
+* Fixed Size: Once an array is created, its size cannot be changed. The size is set when you create the array.
+* Same Data Type: All elements in an array must be of the same type (e.g., int[], string[]).
+* Zero-based Indexing: The first element of the array is at index 0, the second at index 1, and so on.
+* Efficient Memory Usage: Arrays are a more memory-efficient way to store data compared to other collection types because their size is fixed and they don't require resizing.
+* Example:
+```
+class Program
+{
+    static void Main()
+    {
+        // Declaring and initializing an array of integers
+        int[] numbers = { 1, 2, 3, 4, 5 }; // Array with 5 elements
+
+        // Accessing array elements by index
+        Console.WriteLine(numbers[0]);  // Outputs: 1 (First element)
+        Console.WriteLine(numbers[4]);  // Outputs: 5 (Last element)
+
+        // Changing an element in the array
+        numbers[2] = 10;
+        Console.WriteLine(numbers[2]);  // Outputs: 10
+    }
+}
+```
+___
 ## List<T>
 * In C#, List<T> is a generic collection class provided by the .NET framework that allows you to store a collection of elements of the same type. It is part of the System.Collections.Generic namespace. Unlike arrays, List<T> is dynamic, meaning it can grow or shrink in size as elements are added or removed. It also provides methods for easy access, modification, and manipulation of elements in the list.
 * Example
