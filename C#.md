@@ -157,3 +157,30 @@ class MathConstants
     public const double Pi = 3.14159; // Cannot change this value
 }
 ```
+
+### Constructor
+* A constructor is a special method used to initialize objects. It is automatically called when an object of a class is created.
+
+Features of Constructors in C#:
+* Same Name as the Class – The constructor must have the same name as the class.
+* No Return Type – A constructor does not return any value, not even void.
+* Can be Overloaded – You can have multiple constructors with different parameters (constructor overloading).
+* Called Automatically – When you create an instance of a class, the constructor is called to initialize the object.
+* Example:
+```
+class Car
+{
+    public string Brand;
+
+    // Constructor
+    public Car(string brand)
+    {
+        Brand = brand;
+    }
+
+    public void Show()
+    {
+        Console.WriteLine("Brand: " + Brand);
+    }
+}
+```
