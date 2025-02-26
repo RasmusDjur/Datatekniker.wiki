@@ -184,3 +184,33 @@ class Car
     }
 }
 ```
+
+### The try and catch Keywords:
+* The try and catch keywords are used to handle exceptions in C#. An exception is an error that occurs during the execution of the program. The try block contains code that might throw an exception, and the catch block defines how to handle it. This mechanism ensures that a program can continue running even if an error occurs.
+
+* Just like the override keyword allows a derived class to replace a method from a parent class, try and catch allow us to handle errors in a specific way, preventing them from disrupting the entire program flow.
+* Example
+
+```
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            // Code that may throw an exception
+            int number = int.Parse("abc");  // This will throw a FormatException
+        }
+        catch (FormatException ex)
+        {
+            // Handle the exception specifically
+            Console.WriteLine("Error: " + ex.Message);
+        }
+        catch (Exception ex)
+        {
+            // Handle any other general exceptions
+            Console.WriteLine("General error: " + ex.Message);
+        }
+    }
+}
+```
