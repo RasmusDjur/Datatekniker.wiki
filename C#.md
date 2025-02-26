@@ -1,21 +1,21 @@
-### Namespace
+## Namespace
 * A namespace is used to organize code and prevent naming conflicts.
 * It acts like a "folder" for classes and methods.
 ___
-### Class
+## Class
 * A class is a blueprint for creating objects.
 * It defines what properties (variables) and methods (functions) an object can have.
 * Example:
 ___
-### static
+## static
 * static means the method or variable belongs to the class itself, not an object of the class.
 ___
-### void
+## void
 * The method does not return a value.
 * When to Use void: You would typically use void when the method's purpose is to perform an action, rather than to compute and return a value. This is common for methods that modify the state of an object, print output, or interact with external systems, but don't need to return anything to the caller.
 * When Not to Use void: You should not use void if the method needs to return data to the calling code. In this case, the method should return a specific type, such as int, string, bool, etc., depending on what data you want to send back.
 ___
-### Main
+## Main
 * It is the first method that runs when the program starts.
 ```
 namespace MinApplikation 
@@ -30,7 +30,7 @@ namespace MinApplikation
 }
 ```
 ___
-### public
+## public
 * public means the method or variable can be accessed from anywhere.
 * Example:
 ```
@@ -39,7 +39,7 @@ public class Person {
 }
 ```
 ___
-### private
+## private
 * private means the method or variable can only be accessed within the same class.
 * Example:
 ```
@@ -54,7 +54,7 @@ class Person
 }
 ```
 ___
-### internal
+## internal
 * internal means that a class or method can only be accessed within the same assembly (same project in Visual Studio).
 * Example:
 ```
@@ -67,7 +67,7 @@ internal class MyClass
 }
 ```
 ___
-### protected
+## protected
 * protected means the method or variable can be accessed within the same class and in derived (child) classes.
 * Example:
 ```
@@ -89,7 +89,7 @@ class Dog : Animal
 }
 ```
 ___
-### abstract
+## abstract
 * abstract is used in an abstract class, which cannot be instantiated.
 * An abstract method must be overridden in derived classes.
 * Example:
@@ -108,7 +108,7 @@ class Dog : Animal
 }
 ```
 ___
-### override
+## override
 * The override keyword is used to replace a method from an inherited class (a parent class).
 * This is part of polymorphism, one of the key concepts of OOP.
 * Example:
@@ -130,7 +130,7 @@ class Dog : Animal
 }
 ```
 ___
-### new
+## new
 * new is used to create an instance (object) of a class.
 * Example:
 ```
@@ -143,7 +143,7 @@ Person p = new Person(); // Creating a new object
 p.Name = "John";
 ```
 ___
-### this
+## this
 * this refers to the current instance of the class.
 * It is often used to avoid naming conflicts.
 * Example:
@@ -159,7 +159,7 @@ class Person
 }
 ```
 ___
-### const
+## const
 * const is used for variables that cannot change after being assigned.
 * Example:
 ```
@@ -169,10 +169,10 @@ class MathConstants
 }
 ```
 ___
-### Constructor
+## Constructor
 * A constructor is a special method used to initialize objects. It is automatically called when an object of a class is created.
 
-Features of Constructors in C#:
+### Features of Constructors in C#:
 * Same Name as the Class – The constructor must have the same name as the class.
 * No Return Type – A constructor does not return any value, not even void.
 * Can be Overloaded – You can have multiple constructors with different parameters (constructor overloading).
@@ -196,7 +196,7 @@ class Car
 }
 ```
 ___
-### try, catch, and throw
+## try, catch, and throw
 The try, catch, and throw keywords are used together to handle and raise exceptions in C#. An exception is an error that occurs during the execution of the program.
 
 * try block contains the code that might throw an exception.
@@ -205,7 +205,7 @@ The try, catch, and throw keywords are used together to handle and raise excepti
 
 * Just like the override keyword allows a derived class to replace a method from a parent class, try and catch allow us to handle errors in a specific way, preventing them from disrupting the entire program flow.
 
-When to Use throw:
+### When to Use throw:
 * Throwing an Exception: You can use throw to raise an exception when something goes wrong. This is commonly used for input validation or when some business rule fails.
 * Re-throwing an Exception: You can also use throw to re-throw an exception after catching it, to allow further handling by higher levels of your program.
 
@@ -260,16 +260,16 @@ class Program
 }
 ```
 ___
-### List<T>
+## List<T>
 * In C#, List<T> is a generic collection class provided by the .NET framework that allows you to store a collection of elements of the same type. It is part of the System.Collections.Generic namespace. Unlike arrays, List<T> is dynamic, meaning it can grow or shrink in size as elements are added or removed. It also provides methods for easy access, modification, and manipulation of elements in the list.
 
-Key Features:
+### Key Features:
 * Dynamic Size: The size of the list can change automatically as you add or remove elements.
 * Type Safety: Since it's a generic collection, List<T> ensures that only elements of the specified type T can be added.
 * Indexing: You can access elements in a list using an index (like an array).
 * Provides Useful Methods: Methods like Add(), Remove(), Insert(), Contains(), and more, make it easy to work with collections of data.
 
-Key Methods and Properties for List<T>:
+### Key Methods and Properties for List<T>:
 * Add(): Adds an element to the end of the list.
 ```
 myList.Add(5);
@@ -278,51 +278,35 @@ myList.Add(5);
 ```
 myList.Insert(1, 10);  // Inserts 10 at index 1
 ```
-Remove(): Removes the first occurrence of a specific element.
-
-csharp
-Copy
-Edit
+* Remove(): Removes the first occurrence of a specific element.
+```
 myList.Remove(5);  // Removes the first occurrence of 5
-RemoveAt(): Removes the element at a specified index.
-
-csharp
-Copy
-Edit
+```
+* RemoveAt(): Removes the element at a specified index.
+```
 myList.RemoveAt(2);  // Removes the element at index 2
-Contains(): Checks if the list contains a specific element.
-
-csharp
-Copy
-Edit
+```
+* Contains(): Checks if the list contains a specific element.
+```
 bool containsValue = myList.Contains(10);
-Count: Gets the number of elements in the list.
-
-csharp
-Copy
-Edit
+```
+* Count: Gets the number of elements in the list.
+```
 int numberOfElements = myList.Count;
+```
 Clear(): Removes all elements from the list.
-
-csharp
-Copy
-Edit
+```
 myList.Clear();
-IndexOf(): Returns the index of the first occurrence of a specified element.
-
-csharp
-Copy
-Edit
+```
+* IndexOf(): Returns the index of the first occurrence of a specified element.
+```
 int index = myList.IndexOf(10);  // Returns the index of 10
-Sort(): Sorts the elements of the list.
-
-csharp
-Copy
-Edit
+```
+* Sort(): Sorts the elements of the list.
+```
 myList.Sort();
-Reverse(): Reverses the order of the elements in the list.
-
-csharp
-Copy
-Edit
+```
+* Reverse(): Reverses the order of the elements in the list.
+```
 myList.Reverse();
+```
