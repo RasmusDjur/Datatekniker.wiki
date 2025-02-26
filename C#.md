@@ -187,7 +187,7 @@ class Car
 }
 ```
 
-### try, catch, and throw:
+### try, catch, and throw
 The try, catch, and throw keywords are used together to handle and raise exceptions in C#. An exception is an error that occurs during the execution of the program.
 
 * try block contains the code that might throw an exception.
