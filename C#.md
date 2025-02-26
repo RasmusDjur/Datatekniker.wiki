@@ -301,45 +301,26 @@ ___
 * Provides Useful Methods: Methods like Add(), Remove(), Insert(), Contains(), and more, make it easy to work with collections of data.
 
 ### Key Methods and Properties for List<T>:
-* Add(): Adds an element to the end of the list.
 ```
-myList.Add(5);
-```
-* Insert(): Inserts an element at a specific index in the list.
-```
+myList.Add(5); // Adds an element to the end of the list.
+
 myList.Insert(1, 10);  // Inserts 10 at index 1
-```
-* Remove(): Removes the first occurrence of a specific element.
-```
+
 myList.Remove(5);  // Removes the first occurrence of 5
-```
-* RemoveAt(): Removes the element at a specified index.
-```
+
 myList.RemoveAt(2);  // Removes the element at index 2
-```
-* Contains(): Checks if the list contains a specific element.
-```
-bool containsValue = myList.Contains(10);
-```
-* Count: Gets the number of elements in the list.
-```
-int numberOfElements = myList.Count;
-```
-Clear(): Removes all elements from the list.
-```
-myList.Clear();
-```
-* IndexOf(): Returns the index of the first occurrence of a specified element.
-```
+
+bool containsValue = myList.Contains(10); // Checks if the list contains a specific element.
+
+int numberOfElements = myList.Count; // Gets the number of elements in the list.
+
+myList.Clear(); // Removes all elements from the list.
+
 int index = myList.IndexOf(10);  // Returns the index of 10
-```
-* Sort(): Sorts the elements of the list.
-```
-myList.Sort();
-```
-* Reverse(): Reverses the order of the elements in the list.
-```
-myList.Reverse();
+
+myList.Sort(); // Sorts the elements of the list.
+
+myList.Reverse(); // Reverses the order of the elements in the list.
 ```
 ___
 ## Stack
