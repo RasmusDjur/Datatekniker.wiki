@@ -260,3 +260,69 @@ class Program
 }
 ```
 ___
+### List<T>
+* In C#, List<T> is a generic collection class provided by the .NET framework that allows you to store a collection of elements of the same type. It is part of the System.Collections.Generic namespace. Unlike arrays, List<T> is dynamic, meaning it can grow or shrink in size as elements are added or removed. It also provides methods for easy access, modification, and manipulation of elements in the list.
+
+Key Features:
+* Dynamic Size: The size of the list can change automatically as you add or remove elements.
+* Type Safety: Since it's a generic collection, List<T> ensures that only elements of the specified type T can be added.
+* Indexing: You can access elements in a list using an index (like an array).
+* Provides Useful Methods: Methods like Add(), Remove(), Insert(), Contains(), and more, make it easy to work with collections of data.
+
+Key Methods and Properties for List<T>:
+* Add(): Adds an element to the end of the list.
+```
+myList.Add(5);
+```
+* Insert(): Inserts an element at a specific index in the list.
+```
+myList.Insert(1, 10);  // Inserts 10 at index 1
+```
+Remove(): Removes the first occurrence of a specific element.
+
+csharp
+Copy
+Edit
+myList.Remove(5);  // Removes the first occurrence of 5
+RemoveAt(): Removes the element at a specified index.
+
+csharp
+Copy
+Edit
+myList.RemoveAt(2);  // Removes the element at index 2
+Contains(): Checks if the list contains a specific element.
+
+csharp
+Copy
+Edit
+bool containsValue = myList.Contains(10);
+Count: Gets the number of elements in the list.
+
+csharp
+Copy
+Edit
+int numberOfElements = myList.Count;
+Clear(): Removes all elements from the list.
+
+csharp
+Copy
+Edit
+myList.Clear();
+IndexOf(): Returns the index of the first occurrence of a specified element.
+
+csharp
+Copy
+Edit
+int index = myList.IndexOf(10);  // Returns the index of 10
+Sort(): Sorts the elements of the list.
+
+csharp
+Copy
+Edit
+myList.Sort();
+Reverse(): Reverses the order of the elements in the list.
+
+csharp
+Copy
+Edit
+myList.Reverse();
