@@ -12,7 +12,7 @@ function sendEmail() {
 
 }
 ```
-* Magic Stings/Numbers - 
+* Magic Stings/Numbers 
 ```
 Dont do this 
 if (age > 21) {
@@ -25,3 +25,6 @@ if (age > legalDrinkingAge) {
    //
 }
 ``` 
+* Lava Flow - not working on a project using github
+* Cut and Paste 
+*Poltergeist 
