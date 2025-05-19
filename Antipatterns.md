@@ -8,7 +8,20 @@ function execute() {
 }
 
 Do this 
-// function sendEmail() {
+function sendEmail() {
 
 }
 ```
+* Magic Stings/Numbers - 
+```
+Dont do this 
+if (age > 21) {
+   // do something
+}
+
+Do this 
+const legalDrinkingAge = 21;
+if (age > legalDrinkingAge) {
+   //
+}
+``` 
